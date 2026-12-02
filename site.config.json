@@ -3,6 +3,15 @@
   "siteUrl": "https://autoyard.online",
   "androidPackage": "com.autoyard.app",
   "playStoreLive": true,
+  "appStoreId": "6837476640",
+  "appStoreStatus": "preorder",
+  "appStoreCountries": {
+    "tr": "tr",
+    "en": "us",
+    "es": "es",
+    "de": "de",
+    "fr": "fr"
+  },
   "developerName": "Burak Gürgil",
   "contactEmail": "gurgilburak@gmail.com",
   "country": "Türkiye",

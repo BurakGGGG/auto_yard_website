@@ -25,6 +25,9 @@ const config = JSON.parse(readFileSync(join(root, "site.config.json"), "utf8"));
 config.siteUrl = resolveSiteUrl();
 config.year = String(new Date().getFullYear());
 config.playUrl = `https://play.google.com/store/apps/details?id=${config.androidPackage}`;
+// App Store: "preorder" (ön sipariş, 2026-12-01) · "live" · "soon". Her dil kendi ülke mağazasına gider (tr → TR).
+const appStoreUrlFor = (lang) =>
+  `https://apps.apple.com/${(config.appStoreCountries || {})[lang] || "us"}/app/auto-yard/id${config.appStoreId}`;
 
 const LANGS = config.languages; // ["tr", "en", "es", "de", "fr"] — ilki varsayılan (kök, x-default)
 const i18n = Object.fromEntries(LANGS.map((l) => [l, JSON.parse(readFileSync(join(src, "i18n", `${l}.json`), "utf8"))]));
@@ -60,6 +63,7 @@ const partials = Object.fromEntries(
   readdirSync(join(src, "partials")).map((f) => [f.replace(/\.html$/, ""), readFileSync(join(src, "partials", f), "utf8")]),
 );
 partials.cta = config.playStoreLive ? partials["cta-live"] : partials["cta-soon"];
+partials["ios-badge"] = config.appStoreStatus === "soon" ? partials["ios-badge-soon"] : partials["ios-badge-live"];
 partials["cta-small"] = config.playStoreLive ? partials["cta-small-live"] : partials["cta-small-soon"];
 
 function lookup(ctx, key) {
@@ -137,6 +141,7 @@ for (const s of sources) {
   const home = urlOf(L.paths.home);
   const ctx = {
     ...config,
+    appStoreUrl: appStoreUrlFor(lang),
     t: L.t,
     lang,
     locale: L.locale,
@@ -237,10 +242,10 @@ function structuredData(ctx, faqItems) {
     url: ctx.homeUrl,
     image: ctx.ogImage,
     inLanguage: LANGS,
-    operatingSystem: "Android",
+    operatingSystem: config.appStoreStatus === "soon" ? "Android" : "Android, iOS",
     applicationCategory: "GameApplication",
     genre: ctx.t.ld_genres.split(", "),
-    gamePlatform: "Android",
+    gamePlatform: config.appStoreStatus === "soon" ? "Android" : ["Android", "iOS"],
     author: { "@type": "Person", name: config.developerName },
     offers: { "@type": "Offer", price: "0", priceCurrency: "TRY" },
   };
@@ -281,7 +286,8 @@ writeFileSync(join(out, "llms.txt"), llmsTxt());
 function llmsTxt() {
   const en = i18n.en.llms;
   const status = config.playStoreLive ? `${en.status_live} ${config.playUrl}` : `${en.status_soon} (${config.androidPackage}).`;
-  const lines = [`# ${config.name}`, "", `> ${en.summary}`, "", ...en.facts.map((f) => `- ${f}`), `- ${status}`, `- Developer: ${config.developerName}. Contact: ${config.contactEmail}`, ""];
+  const iosStatus = config.appStoreStatus === "soon" ? "" : `${en[`status_ios_${config.appStoreStatus}`]} ${appStoreUrlFor("en")}`;
+  const lines = [`# ${config.name}`, "", `> ${en.summary}`, "", ...en.facts.map((f) => `- ${f}`), `- ${status}`, ...(iosStatus ? [`- ${iosStatus}`] : []), `- Developer: ${config.developerName}. Contact: ${config.contactEmail}`, ""];
   for (const lang of LANGS) {
     const L = i18n[lang];
     lines.push(`## ${L.llms.heading}`, "");

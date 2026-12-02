@@ -33,9 +33,9 @@
     "cta_soon_note": "Coming soon to Google Play · Android · Free",
     "cta_live": "Get it free on Google Play",
     "cta_live_small": "Download",
-    "cta_live_note": "Android · Free · Optional in-app purchases",
+    "cta_live_note": "Android & iPhone · Free · Optional in-app purchases · Out on iPhone December 12",
     "badge_play_top": "GET IT ON",
-    "badge_ios_top": "Coming soon to the",
+    "badge_ios_top": "PRE-ORDER ON THE",
     "footer_nav": "Legal and support",
     "privacy": "Privacy Policy",
     "terms": "Terms of Use",
@@ -94,6 +94,8 @@
       "Account: playable as a guest without an account; signing in with Google, Facebook or a one-time email code backs up progress to the cloud (Firebase); Google, Facebook and email sign-in with the same email are one game account. Account deletion is available in the game and on the website."
     ],
     "status_live": "Google Play:",
+    "status_ios_preorder": "App Store (pre-order, releases December 12, 2026):",
+    "status_ios_live": "App Store:",
     "status_soon": "Status: not released yet, coming soon to Google Play"
   }
 }
