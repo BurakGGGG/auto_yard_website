@@ -367,6 +367,11 @@ function imageSize(buf) {
 // --- vercel.json yönlendirmeleri gerçek sayfalara gitmeli
 const vercel = JSON.parse(readFileSync(join(root, "vercel.json"), "utf8"));
 for (const r of [...(vercel.redirects || []), ...(vercel.rewrites || [])]) {
+  if (/^https:\/\//.test(r.destination)) {
+    // dış hedef (mağaza bağlantıları): yalnız izinli mağaza alanları
+    if (!/^https:\/\/(apps\.apple\.com|play\.google\.com)\//.test(r.destination)) err("vercel.json", `izinsiz dış yönlendirme: ${r.source} → ${r.destination}`);
+    continue;
+  }
   if (!pageFileFor(r.destination)) err("vercel.json", `yönlendirme hedefi yok: ${r.source} → ${r.destination}`);
 }
 for (const f of ["robots.txt", "sitemap.xml", "site.webmanifest", "404.html", "llms.txt", "favicon.ico"]) {
