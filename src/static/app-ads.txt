@@ -3,6 +3,7 @@
 appodeal.com, 253504, DIRECT
 bidmachine.io,1,DIRECT
 bidmachine.io,466,DIRECT
+bidmachine.io,1939,DIRECT
 google.com, pub-1165868533288337, DIRECT, f08c47fec0942fa0
 google.com, pub-7600792684276223, DIRECT, f08c47fec0942fa0
 facebook.com, 3822508371411671, DIRECT, c3e20eee3f780d68
