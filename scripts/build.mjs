@@ -25,7 +25,7 @@ const config = JSON.parse(readFileSync(join(root, "site.config.json"), "utf8"));
 config.siteUrl = resolveSiteUrl();
 config.year = String(new Date().getFullYear());
 config.playUrl = `https://play.google.com/store/apps/details?id=${config.androidPackage}`;
-// App Store: "preorder" (ön sipariş, 2026-12-01) · "live" · "soon". Her dil kendi ülke mağazasına gider (tr → TR).
+// App Store: "preorder" (ön kayıt, 2026-12-01) · "live" (2026-12-12 çıktı) · "soon". Her dil kendi ülke mağazasına gider (tr → TR).
 const appStoreUrlFor = (lang) =>
   `https://apps.apple.com/${(config.appStoreCountries || {})[lang] || "us"}/app/auto-yard/id${config.appStoreId}`;
 

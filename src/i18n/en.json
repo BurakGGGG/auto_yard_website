@@ -33,9 +33,9 @@
     "cta_soon_note": "Coming soon to Google Play · Android · Free",
     "cta_live": "Get it free on Google Play",
     "cta_live_small": "Download",
-    "cta_live_note": "Android & iPhone · Free · Optional in-app purchases · Out on iPhone December 12",
+    "cta_live_note": "Android & iPhone · Free · Optional in-app purchases",
     "badge_play_top": "GET IT ON",
-    "badge_ios_top": "PRE-ORDER ON THE",
+    "badge_ios_top": "Download on the",
     "footer_nav": "Legal and support",
     "privacy": "Privacy Policy",
     "terms": "Terms of Use",
@@ -54,14 +54,24 @@
     "share_native": "Share…",
     "share_copy": "Copy link",
     "updated": "Last updated",
-    "ld_genres": "Simulation, Racing, Repair",
-    "video_label": "Short gameplay clips: repairs in the garage, a scrap-to-classic restoration, a drag race, the junkyard and a master's garage",
+    "ld_genres": "Simulation, Racing, Repair, Car tuning",
+    "video_label": "Auto Yard trailer: player garages, repairs, a Şahan going from junk to tuned, a tuned car show and a drag race",
     "video_pause": "Pause video",
     "video_play": "Play video",
     "share_whatsapp": "Share on WhatsApp",
     "share_x": "Share on X (Twitter)",
     "share_telegram": "Share on Telegram",
-    "og_alt": "Auto Yard logo and tagline over a decorated garage in the city"
+    "og_alt": "Auto Yard logo and the words 'The tuning shop is open'; five tuned cars in front of neon lights",
+    "nav_mod": "Tuning",
+    "mod_id": "tuning",
+    "hero_bg_alt": "Tuned cars on a wet floor in front of neon bars: a white sports car, an orange coupe, a red sedan and a black SUV",
+    "poster_alt": "A frame from the trailer: a garage with a garden and tuned cars glowing with underglow neon",
+    "ba_before": "Before",
+    "ba_after": "After",
+    "ba_range": "Compare the before and after images",
+    "ba_alt_before": "Before: a dusty brown Tofan Şahan with factory wheels parked in front of a garage",
+    "ba_alt_after": "After: the same Tofan Şahan in glossy blue with gold wheels, lowered suspension and cyan underglow",
+    "ba_caption": "Same Tofan Şahan, same shot: as found on the left, after a visit to the tuning shop on the right."
   },
   "script": {
     "required": "This field is required.",
@@ -85,17 +95,18 @@
   "llms": {
     "heading": "English pages",
     "faq": "Frequently asked questions (English)",
-    "summary": "Auto Yard is a free garage, car repair and drag racing game for Android, in Turkish, English, Spanish, German and French.",
+    "summary": "Auto Yard is a free garage, car repair, car tuning and drag racing game for Android and iPhone, playable in 8 languages (this website: Turkish, English, Spanish, German and French).",
     "facts": [
-      "Gameplay: repair customers' cars that pull over from live city traffic (7 job types, 3 lifts), restore 28 classics from the junkyard, race 300 m drags with timing-based launches and gear shifts, tune cars (30 parts per car), decorate the garage (263 items) and collect 74 ownable cars from 36 brands via delivery crates with published odds.",
-      "Social: add friends by code or a 1-hour invite link, visit their garages, race their tuned cars, get revenge after a loss; sign-in (Google, Facebook or a one-time email code) required for social features and cloud save.",
-      "Price: free to play. Optional gem packs via Google Play Billing. Optional rewarded ads (Appodeal) only when the player taps WATCH AD; ads never give gems.",
-      "Platform: Android 7.0 or newer (64-bit). Languages: Turkish, English, Spanish, German, French. Age rating target: 13+.",
-      "Account: playable as a guest without an account; signing in with Google, Facebook or a one-time email code backs up progress to the cloud (Firebase); Google, Facebook and email sign-in with the same email are one game account. Account deletion is available in the game and on the website."
+      "Gameplay: repair customers' cars that pull over from live city traffic (7 job types), restore 28 classics from the junkyard, race drags with timing-based launches and gear shifts, decorate the garage (492 items) and collect 80 ownable cars from 37 brands via delivery crates with published odds.",
+      "Tuning (December 2026 update): a tuning garage with a turntable and the CAR PARTS shop — 294 cosmetic parts: 106 paint colors (gloss, metallic, matte, pearl), a magic spray for any custom color, 34 wraps, 44 rims with adjustable rim size, rim paint incl. chrome, caliper paint, semi-slick and off-road tires, 5 coilovers (ride height and camber), window tint, headlight and taillight colors, underglow neon and plates with custom text. Daily deals and parts crates with published odds. Performance tuning: 30 parts per car in 6 categories with a live dyno. Tuned looks are visible to other players (garage visits, drag races, leaderboard replays).",
+      "Social: add friends by code or a 1-hour invite link, visit their garages, race their tuned cars, get revenge after a loss; sign-in (Google, Apple on iPhone, Facebook or a one-time email code) required for social features and cloud save.",
+      "Price: free to play. Optional gem packs via Google Play Billing or the App Store. Optional rewarded ads (Appodeal) only when the player taps WATCH AD; ads never give gems.",
+      "Platform: Android 7.0 or newer (64-bit) and iPhone with iOS 15 or newer. In-game languages: Turkish, English, Spanish, German, French, Portuguese, Russian, Indonesian (this website: the first five). Age rating target: 13+.",
+      "Account: playable as a guest without an account; signing in with Google, Apple, Facebook or a one-time email code backs up progress to the cloud (Firebase). Account deletion is available in the game and on the website."
     ],
     "status_live": "Google Play:",
     "status_ios_preorder": "App Store (pre-order, releases December 12, 2026):",
-    "status_ios_live": "App Store:",
+    "status_ios_live": "App Store (iPhone):",
     "status_soon": "Status: not released yet, coming soon to Google Play"
   }
 }

@@ -1,24 +1,24 @@
-<!--meta {"updated": "2026-12-02", "title": "Auto Yard", "description": "Auto Yard: fix cars in your city garage, restore classics from the junkyard and win drag races. A free garage game for Android."} -->
-<section class="hero rays">
+<!--meta {"updated": "2026-12-12", "title": "Auto Yard", "description": "Auto Yard: repair cars in your garage, rebuild them in the tuning shop and win drag races. A free garage game for Android and iPhone."} -->
+<div class="news-bar">
+  <p><span class="tag-new">NEW</span> The tuning shop is open, and Auto Yard is now on iPhone too! <a href="#tuning">See the tuning →</a></p>
+</div>
+
+<section class="hero-neon">
+  {{> hero-bg}}
   <div class="wrap hero-inner">
     <div class="hero-copy">
-      <img class="hero-logo" src="{{asset:/assets/img/brand/logo-960.webp}}" width="960" height="198" alt="Auto Yard logo: blue AUTO and yellow YARD letters next to a smoking tire" fetchpriority="high">
-      <h1>Build your garage, <span class="hl">fix cars</span>, win on the strip!</h1>
-      <p class="lead">Repair the cars that pull over from the city traffic, bring junkyard classics back to life and nail your gear shifts on the drag strip. Grow your garage with every win and design the garage of your dreams.</p>
+      <p class="neon-kicker"><span class="tag-new">NEW</span> Big update: Tuning</p>
+      <img class="hero-logo" src="{{asset:/assets/img/brand/logo-960.webp}}" width="960" height="198" alt="Auto Yard logo: blue AUTO and yellow YARD letters next to a smoking tire">
+      <h1>Build your garage, fix cars, <span class="hl">make them shine!</span></h1>
+      <p class="lead">Repair your customers' cars, rescue classics from the junkyard, then rebuild your ride in the tuning shop: paint, wraps, rims, stance, neon. Shift right on time at the drag strip and make yours the coolest garage in town.</p>
       {{> cta}}
       <ul class="chips">
-        <li>{{> chip-check}}Free to play</li>
+        <li>{{> chip-check}}Free</li>
         <li>{{> chip-check}}Android 7.0+</li>
-        <li>{{> chip-check}}English · Español · Deutsch · Français · Türkçe</li>
+        <li>{{> chip-check}}iPhone · iOS 15+</li>
+        <li>{{> chip-check}}8 languages</li>
         <li>{{> chip-check}}Play as a guest</li>
       </ul>
-    </div>
-    <div class="device" data-video>
-      <div class="screen">
-        <img src="{{asset:/assets/img/poster/poster-1280.webp}}" srcset="{{asset:/assets/img/poster/poster-640.webp}} 640w, {{asset:/assets/img/poster/poster-960.webp}} 960w, {{asset:/assets/img/poster/poster-1280.webp}} 1280w" sizes="(min-width: 960px) 560px, 92vw" width="1280" height="720" alt="A frame from the game: cars being repaired on lifts in a brick-walled garage">
-        <video muted loop playsinline preload="none" data-src="{{asset:/assets/video/tanitim-720.mp4}}" data-src-small="{{asset:/assets/video/tanitim-480.mp4}}" aria-label="{{t.video_label}}" hidden></video>
-      </div>
-      {{> video-toggle}}
     </div>
   </div>
 </section>
@@ -27,14 +27,85 @@
 <section class="stats" aria-label="Auto Yard in numbers">
   <div class="wrap">
     <ul>
-      <li><strong>74</strong><span>cars you can own</span></li>
+      <li><strong>80</strong><span>cars you can own</span></li>
+      <li><strong>294</strong><span>tuning parts</span></li>
+      <li><strong>492</strong><span>decor items</span></li>
       <li><strong>28</strong><span>classics to restore</span></li>
-      <li><strong>263</strong><span>decor items</span></li>
       <li><strong>99</strong><span>levels</span></li>
     </ul>
   </div>
 </section>
 <div class="hazard" aria-hidden="true"></div>
+
+<section class="mod-section" id="tuning" aria-labelledby="tuning-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker kicker-neon">New · Tuning shop</p>
+      <h2 id="tuning-title" class="neon-title">Rebuild your car <span class="hl-neon">from scratch</span></h2>
+      <p>The workshop's second shutter is up: behind it waits a whole tuning garage with a turntable, parts shelves and crates. Drag the slider and see the difference.</p>
+    </div>
+
+    {{> before-after}}
+
+    <ul class="mod-grid" data-reveal>
+      <li class="mod-card"><span class="sw sw-paint" aria-hidden="true"></span><h3>Paint</h3><span class="mod-count">106 colors</span><p>Gloss, metallic, matte and pearl finishes.</p></li>
+      <li class="mod-card"><span class="sw sw-spray" aria-hidden="true"></span><h3>Magic spray</h3><span class="mod-count">Any color</span><p>Pick your own color from the color wheel and spray it on.</p></li>
+      <li class="mod-card"><span class="sw sw-wrap" aria-hidden="true"></span><h3>Wraps</h3><span class="mod-count">34 wraps</span><p>GT stripes, checkers, JDM tape, camo, carbon, tiger.</p></li>
+      <li class="mod-card"><span class="sw sw-rim" aria-hidden="true"></span><h3>Rims</h3><span class="mod-count">44 rims</span><p>Make the rim size bigger or smaller, inch by inch.</p></li>
+      <li class="mod-card"><span class="sw sw-rimpaint" aria-hidden="true"></span><h3>Rim paint</h3><span class="mod-count">29 colors</span><p>Alloy, gloss, matte, anodized and legendary chrome.</p></li>
+      <li class="mod-card"><span class="sw sw-caliper" aria-hidden="true"></span><h3>Calipers</h3><span class="mod-count">22 colors</span><p>Brake calipers that pop behind the rims.</p></li>
+      <li class="mod-card"><span class="sw sw-tire" aria-hidden="true"></span><h3>Tires</h3><span class="mod-count">Semi-slick · off-road</span><p>Track tires or chunky off-road tires.</p></li>
+      <li class="mod-card"><span class="sw sw-stance" aria-hidden="true"></span><h3>Stance</h3><span class="mod-count">5 coilovers</span><p>Slam it to the ground and add camber.</p></li>
+      <li class="mod-card"><span class="sw sw-glass" aria-hidden="true"></span><h3>Window tint</h3><span class="mod-count">4 shades</span><p>From light smoke to limo black.</p></li>
+      <li class="mod-card"><span class="sw sw-lights" aria-hidden="true"></span><h3>Head & taillights</h3><span class="mod-count">14 head · 8 tail</span><p>Xenon, ice blue, smoked tails, ruby LED…</p></li>
+      <li class="mod-card"><span class="sw sw-neon" aria-hidden="true"></span><h3>Neon</h3><span class="mod-count">8 underglows</span><p>Rainbow and chaser neons are legendary.</p></li>
+      <li class="mod-card"><span class="sw sw-plate" aria-hidden="true"></span><h3>Plates</h3><span class="mod-count">18 plates</span><p>Write your own text on them.</p></li>
+    </ul>
+
+    <div class="mod-duo" data-reveal>
+      <div class="mod-panel">
+        <h3>The tuning shop</h3>
+        <p>Buy parts with in-game money in the CAR PARTS shop and fit them in your tuning garage.</p>
+        <ul class="ticks">
+          <li>Turntable: spin the car with your finger, check every angle</li>
+          <li>Deal of the day: up to 30% off 3 parts every day</li>
+          <li>Parts crates: epic and legendary parts, odds shown up front</li>
+          <li>Rims, tires and neon you take off go back to your inventory</li>
+        </ul>
+      </div>
+      <div class="mod-panel">
+        <h3>Performance</h3>
+        <p>Power matters as much as looks: 30 parts per car for the engine, turbo, airflow, gearbox, tires and body.</p>
+        <ul class="ticks">
+          <li>5 tiers from Street to Legend, your car moves up a class</li>
+          <li>Live dyno: before/after power curve</li>
+          <li>Carburettors for classics, battery parts for EVs</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="everywhere" data-reveal>
+      <h3>Your build shows up everywhere</h3>
+      <p>The car you worked on doesn't stay in your garage.</p>
+      <ul>
+        <li>{{> icon-garage}}When friends visit your garage</li>
+        <li>{{> icon-flag}}When you're their rival at the drag strip</li>
+        <li>{{> icon-eye}}When your race is replayed on the leaderboard</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt trailer" aria-labelledby="trailer-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker">Trailer</p>
+      <h2 id="trailer-title">Auto Yard in 36 seconds</h2>
+      <p>Garages, repairs, junk to legend, tuning and the drag strip: all straight from the game.</p>
+    </div>
+    {{> trailer}}
+  </div>
+</section>
 
 <section class="section" id="features" aria-labelledby="features-title">
   <div class="wrap">
@@ -44,20 +115,20 @@
       <p>A repair shop, a junkyard, a tuning workshop, a drag strip and your friends: all in one city.</p>
     </div>
     <ul class="feature-list">
-      <li class="feature">
+      <li class="feature" data-reveal>
         <figure class="shot"><img src="{{asset:/assets/img/shots/tamir-en-1280.webp}}" srcset="{{asset:/assets/img/shots/tamir-en-640.webp}} 640w, {{asset:/assets/img/shots/tamir-en-1280.webp}} 1280w" sizes="(min-width: 900px) 600px, 92vw" width="1280" height="775" loading="lazy" decoding="async" alt="City view: a Volkan Passage B5 being repaired in front of a decorated garage, with the repair panel open"></figure>
         <div>
           <p class="kicker">Repair shop</p>
           <h3>Customers come straight from traffic</h3>
-          <p>A broken-down car pulls over; you tap it and put it on a lift. Engine, brakes, tires, bodywork, upholstery… When the job is done, tap the ₺ bubble to collect. Waiting customers get impatient: leave them too long and they honk and drive off!</p>
+          <p>A broken-down car pulls over; you tap it and put it on a lift. Engine, brakes, tires, bodywork, upholstery… When the job is done, tap the money bubble to collect. Waiting customers get impatient: leave them too long and they honk and drive off!</p>
           <ul class="ticks">
             <li>7 job types, from quick tire swaps to brake overhauls</li>
-            <li>3 movable lifts, 4 garage sizes and repair-speed upgrades</li>
+            <li>Movable lifts, a growing garage and repair-speed upgrades</li>
             <li>10 garage ranks and 99 levels</li>
           </ul>
         </div>
       </li>
-      <li class="feature">
+      <li class="feature" data-reveal>
         <figure class="shot"><img src="{{asset:/assets/img/shots/hurdalik-en-1280.webp}}" srcset="{{asset:/assets/img/shots/hurdalik-en-640.webp}} 640w, {{asset:/assets/img/shots/hurdalik-en-1280.webp}} 1280w" sizes="(min-width: 900px) 600px, 92vw" width="1280" height="775" loading="lazy" decoding="async" alt="The junkyard: scrap piles, a crane, a water tower and rusty classic cars"></figure>
         <div>
           <p class="kicker">Junkyard</p>
@@ -65,17 +136,17 @@
           <p>Rusty classics are waiting at the junkyard on the map. Dig through the piles, collect parts from bolts to pistons and ask a friend for the one you're missing. The wreck on your lift turns into a shiny classic, stage by stage.</p>
           <ul class="ticks">
             <li>28 classics, from the Anadur A-67 to the Lambertini Miruna</li>
-            <li>3 new cars every day, piles that refill every 8 hours</li>
+            <li>New cars every day, piles that refill over time</li>
             <li>A separate map with Necati, his apprentice Cemo and its own music</li>
           </ul>
         </div>
       </li>
-      <li class="feature">
+      <li class="feature" data-reveal>
         <figure class="shot"><img src="{{asset:/assets/img/shots/drag-en-1280.webp}}" srcset="{{asset:/assets/img/shots/drag-en-640.webp}} 640w, {{asset:/assets/img/shots/drag-en-1280.webp}} 1280w" sizes="(min-width: 900px) 600px, 92vw" width="1280" height="775" loading="lazy" decoding="async" alt="Drag strip: two sports cars at the start lights with the rev counter in the corner"></figure>
         <div>
           <p class="kicker">Drag strip</p>
           <h3>Nail the launch, shift on time</h3>
-          <p>No steering on the 300 m strip, just skill: launch the moment the lights turn green and shift when the needle hits the green zone. Rivals are matched to your car, and if you lose you get one rematch.</p>
+          <p>No steering on the strip, just skill: launch the moment the lights turn green and shift when the needle hits the green zone. Rivals are matched to your car, and if you lose you get one rematch.</p>
           <ul class="ticks">
             <li>A real gearbox model with perfect launches and shifts</li>
             <li>A personal record for every car and a ghost of your record pace</li>
@@ -83,33 +154,20 @@
           </ul>
         </div>
       </li>
-      <li class="feature">
-        <figure class="shot"><img src="{{asset:/assets/img/shots/modifiye-en-1280.webp}}" srcset="{{asset:/assets/img/shots/modifiye-en-640.webp}} 640w, {{asset:/assets/img/shots/modifiye-en-1280.webp}} 1280w" sizes="(min-width: 900px) 600px, 92vw" width="1280" height="775" loading="lazy" decoding="async" alt="Tuning workshop: engine parts, a dyno chart and before/after performance bars"></figure>
-        <div>
-          <p class="kicker">Tuning</p>
-          <h3>Take your car up a class</h3>
-          <p>Engine, turbo, airflow, gearbox, tires and body: 30 parts for every car. The dyno shows the before/after difference right away, and the right parts move your car up to the next class.</p>
-          <ul class="ticks">
-            <li>6 categories, 5 tiers from Street to Legend</li>
-            <li>Carburettors for classics, battery parts for EVs</li>
-            <li>Live dyno with a power curve</li>
-          </ul>
-        </div>
-      </li>
-      <li class="feature">
+      <li class="feature" data-reveal>
         <figure class="shot"><img src="{{asset:/assets/img/shots/dekor-en-1280.webp}}" srcset="{{asset:/assets/img/shots/dekor-en-640.webp}} 640w, {{asset:/assets/img/shots/dekor-en-1280.webp}} 1280w" sizes="(min-width: 900px) 600px, 92vw" width="1280" height="775" loading="lazy" decoding="async" alt="Edit garage screen: a grid floor, item categories and workshop items"></figure>
         <div>
           <p class="kicker">Decoration</p>
           <h3>Design the garage of your dreams</h3>
-          <p>Paint the floor tile by tile, build interior walls, hang signs and posters. A jacuzzi, a giant aquarium, even a private helicopter… Show off your cars in the garage for visiting friends to see.</p>
+          <p>Paint the floor tile by tile, build interior walls, hang signs and posters. A jacuzzi, a giant aquarium, cats, even a private helicopter… Show off your cars in the garage for visiting friends to see.</p>
           <ul class="ticks">
-            <li>263 items: workshop, lounge, yard, plants, luxury</li>
+            <li>492 items: workshop, lounge, yard, plants, luxury</li>
             <li>Tile-by-tile floor painting, interior walls and wall coverings</li>
             <li>Decor also raises your Garage Value</li>
           </ul>
         </div>
       </li>
-      <li class="feature">
+      <li class="feature" data-reveal>
         <figure class="shot"><img src="{{asset:/assets/img/shots/arkadaslar-en-1280.webp}}" srcset="{{asset:/assets/img/shots/arkadaslar-en-640.webp}} 640w, {{asset:/assets/img/shots/arkadaslar-en-1280.webp}} 1280w" sizes="(min-width: 900px) 600px, 92vw" width="1280" height="775" loading="lazy" decoding="async" alt="Friends screen: friend cards with avatars, showcase cars and stats"></figure>
         <div>
           <p class="kicker">Friends</p>
@@ -122,7 +180,7 @@
           </ul>
         </div>
       </li>
-      <li class="feature">
+      <li class="feature" data-reveal>
         <figure class="shot"><img src="{{asset:/assets/img/shots/kasa-en-1280.webp}}" srcset="{{asset:/assets/img/shots/kasa-en-640.webp}} 640w, {{asset:/assets/img/shots/kasa-en-1280.webp}} 1280w" sizes="(min-width: 900px) 600px, 92vw" width="1280" height="775" loading="lazy" decoding="async" alt="Showroom shop: the crate list, a super crate on the turntable and the odds for each car"></figure>
         <div>
           <p class="kicker">Collection</p>
@@ -139,11 +197,27 @@
   </div>
 </section>
 
-<section class="cars-section rays" id="cars" aria-labelledby="cars-title">
+<section class="garages rays" aria-labelledby="garages-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker">From players</p>
+      <h2 id="garages-title">Garages built by players</h2>
+      <p>These shots come from real players' garages: neon showrooms, checkered floors, packed collections. What will yours look like?</p>
+    </div>
+    <figure class="pano" data-reveal><img src="{{asset:/assets/img/garages/panorama-1920.webp}}" srcset="{{asset:/assets/img/garages/panorama-960.webp}} 960w, {{asset:/assets/img/garages/panorama-1920.webp}} 1920w" sizes="(min-width: 1180px) 1124px, (min-width: 701px) 94vw, 220vw" width="1920" height="540" loading="lazy" decoding="async" alt="Panorama: a huge garage with a wooden floor holding a collection of dozens of colorful cars, repair lifts on the side"></figure>
+    <ul class="garage-grid" data-reveal>
+      <li><figure><img src="{{asset:/assets/img/garages/garaj-neon-960.webp}}" srcset="{{asset:/assets/img/garages/garaj-neon-640.webp}} 640w, {{asset:/assets/img/garages/garaj-neon-960.webp}} 960w" sizes="(min-width: 1100px) 360px, (min-width: 700px) 46vw, 92vw" width="1280" height="720" loading="lazy" decoding="async" alt="Garage with a glass showroom: tuned cars with neon underglow, a garden with a pond and a city road in the corner"><figcaption>Neon showroom</figcaption></figure></li>
+      <li><figure><img src="{{asset:/assets/img/garages/garaj-sergi-960.webp}}" srcset="{{asset:/assets/img/garages/garaj-sergi-640.webp}} 640w, {{asset:/assets/img/garages/garaj-sergi-960.webp}} 960w" sizes="(min-width: 1100px) 360px, (min-width: 700px) 46vw, 92vw" width="1280" height="720" loading="lazy" decoding="async" alt="Tuned cars on show on a red and checkered floor, next to a lounge with sofas and a Christmas tree"><figcaption>Checkered show floor</figcaption></figure></li>
+      <li><figure><img src="{{asset:/assets/img/garages/garaj-tugla-960.webp}}" srcset="{{asset:/assets/img/garages/garaj-tugla-640.webp}} 640w, {{asset:/assets/img/garages/garaj-tugla-960.webp}} 960w" sizes="(min-width: 1100px) 360px, (min-width: 700px) 46vw, 92vw" width="1280" height="720" loading="lazy" decoding="async" alt="Brick garage: a lift and checkered floor inside, classic cars and a lawn in the yard"><figcaption>Brick garage, classic yard</figcaption></figure></li>
+    </ul>
+  </div>
+</section>
+
+<section class="cars-section section-alt" id="cars" aria-labelledby="cars-title">
   <div class="wrap section-head">
     <p class="kicker">Cars</p>
-    <h2 id="cars-title">74 cars from 36 brands</h2>
-    <p>From the Tofan Şahan to the Togra TX-10, from the Anadur A-67 to the Ferrazzi 488 Pisto, all with realistic performance specs. Scroll to see them.</p>
+    <h2 id="cars-title">80 cars from 37 brands</h2>
+    <p>From the Tofan Şahan to the Togra TX-10, from the Anadur A-67 to the Ferrazzi 488 Pisto, all with realistic performance stats and all ready for tuning. Swipe to see them.</p>
   </div>
   <ul class="car-strip" tabindex="0" aria-labelledby="cars-title">
     {{> cars-en}}
@@ -151,7 +225,7 @@
   <p class="wrap cars-note">There are police cars in the city too: you can watch the chases, but you can't own them.</p>
 </section>
 
-<section class="section section-alt" aria-labelledby="more-title">
+<section class="section" aria-labelledby="more-title">
   <div class="wrap">
     <div class="section-head">
       <p class="kicker">And more</p>
@@ -159,57 +233,65 @@
     </div>
     <ul class="more-grid">
       <li class="more-card"><span class="more-icon" aria-hidden="true">{{> icon-city}}</span><h3>A city that feels alive</h3><p>Traffic lights, police chases with wailing sirens, a showroom billboard that changes every day, birdsong and distant horns.</p></li>
-      <li class="more-card"><span class="more-icon" aria-hidden="true">{{> icon-target}}</span><h3>Tasks and achievements</h3><p>5 daily and 5 weekly tasks that adapt to the way you play, plus 85 stars to earn across 22 achievements.</p></li>
+      <li class="more-card"><span class="more-icon" aria-hidden="true">{{> icon-target}}</span><h3>Tasks and achievements</h3><p>New daily and weekly tasks that adapt to the way you play, plus achievements full of stars to earn.</p></li>
       <li class="more-card"><span class="more-icon" aria-hidden="true">{{> icon-camera}}</span><h3>Photo and cinema mode</h3><p>Hide the HUD, free the camera and take a logo-stamped photo of your garage, or sit back and watch the city in cinema mode.</p></li>
-      <li class="more-card"><span class="more-icon" aria-hidden="true">{{> icon-cloud}}</span><h3>Cloud save</h3><p>Sign in with Google, Facebook or an email code and your progress is backed up to the cloud, so it's safe even if you change phones. You can also just play as a guest.</p></li>
+      <li class="more-card"><span class="more-icon" aria-hidden="true">{{> icon-cloud}}</span><h3>Cloud save</h3><p>Sign in with Google, Apple, Facebook or an email code and your progress is backed up to the cloud, so nothing is lost when you switch phones. You can also play as a guest.</p></li>
       <li class="more-card"><span class="more-icon" aria-hidden="true">{{> icon-shield}}</span><h3>Fair play</h3><p>Ads only open when you tap WATCH AD, and they never give gems. Crate odds are clearly shown in the shop.</p></li>
-      <li class="more-card"><span class="more-icon" aria-hidden="true">{{> icon-music}}</span><h3>Original music</h3><p>Three themes composed for the garage, the drag strip and the junkyard; the city sounds and police sirens are generated in the game too.</p></li>
+      <li class="more-card"><span class="more-icon" aria-hidden="true">{{> icon-music}}</span><h3>Original music</h3><p>Music composed just for the garage, the drag strip and the junkyard; the city sounds and police sirens are generated in the game too.</p></li>
     </ul>
   </div>
 </section>
 
-<section class="section" id="faq" aria-labelledby="faq-title">
+<section class="section section-alt" id="faq" aria-labelledby="faq-title">
   <div class="wrap">
     <div class="section-head">
       <p class="kicker">FAQ</p>
       <h2 id="faq-title">Frequently asked questions</h2>
     </div>
     <div class="faq">
+      <details id="faq-release">
+        <summary>Where can I download it? Is it on iPhone?</summary>
+        <p>Yes! Auto Yard is free on both Google Play and the App Store: <a href="{{playUrl}}" rel="noopener">get it on Google Play</a> or <a href="{{appStoreUrl}}" rel="noopener">download it on the App Store</a>. Sign in with the same account and your progress follows you to both phones.</p>
+      </details>
       <details id="faq-free">
         <summary>Is Auto Yard free?</summary>
-        <p>Yes, it's free to download and play. You can buy optional gem packs on Google Play, but gems are also earned in the game (when you level up, on daily login and from tasks), so you never have to buy anything.</p>
+        <p>Yes, it's free to download and play. You can buy optional gem packs on Google Play or the App Store, but gems are also earned in the game (when you level up, on daily login and from tasks), so you never have to buy anything.</p>
+      </details>
+      <details id="faq-tuning">
+        <summary>How do I get tuning parts?</summary>
+        <p>Buy them with in-game money in the CAR PARTS shop in your tuning garage; 3 parts are on sale every day. Epic and legendary parts and neons come from parts crates, with the odds shown next to each crate. With the MAGIC SPRAY you pick any color you like for gems. Rims, tires, tint, headlights, taillights, neon and plates you take off go back to your inventory; paint, wraps and rim or caliper paint are used up when applied.</p>
+      </details>
+      <details id="faq-visible">
+        <summary>Can my friends see my tuned car?</summary>
+        <p>Yes. Friends who visit your garage, players matched against you at the drag strip and anyone replaying your race on the leaderboard see your car with its paint, rims, neon and stance. Both of you just need an up-to-date version of the game.</p>
       </details>
       <details id="faq-ads">
         <summary>Are there ads in the game?</summary>
-        <p>Only optional rewarded ads. An ad opens only when you tap WATCH AD; in return your race prize is doubled or the remaining time of a long repair is cut in half. There are no interstitial or banner ads, ads never give gems, and you can watch at most 12 ads a day.</p>
+        <p>Only optional rewarded ads. An ad opens only when you tap WATCH AD; in return your race prize is doubled or the remaining time of a long repair is cut in half. There are no interstitial or banner ads, and ads never give gems.</p>
       </details>
       <details id="faq-devices">
         <summary>Which phones can run it?</summary>
-        <p>Android 7.0 or newer, on 64-bit (arm64) phones. The game picks the graphics quality for your phone automatically; you can change it in SETTINGS and turn on battery saver.</p>
+        <p>Android 7.0 or newer on 64-bit (arm64) phones, and iPhones with iOS 15 or newer. The game picks its graphics settings for your phone; you can change them and turn on battery saving in SETTINGS.</p>
       </details>
       <details id="faq-account">
         <summary>Do I need an account?</summary>
-        <p>No, you can play as a guest. If you sign in with Google, Facebook or an email code, your progress is backed up to the cloud and the friend features (invites, garage visits, friend races) unlock.</p>
+        <p>No, you can play as a guest. If you sign in with Google, Apple (on iPhone), Facebook or an email code, your progress is backed up to the cloud and the friend features (invites, garage visits, friend races) unlock.</p>
       </details>
       <details id="faq-friends">
         <summary>How do I play with friends?</summary>
-        <p>Sign in with Google, Facebook or an email code and pick a nickname. On the FRIENDS screen, tap SEND INVITE LINK or enter your friend's code. A friend who opens your invite link adds you straight away; the link is valid for 1 hour. Then you can visit each other's garages and race each other's cars.</p>
+        <p>Sign in and pick a nickname. On the FRIENDS screen, tap SEND INVITE LINK or enter your friend's code. A friend who opens your invite link adds you straight away; the link is valid for 1 hour. Then you can visit each other's garages and race each other's cars.</p>
       </details>
       <details id="faq-crates">
         <summary>Do I know what's inside a crate?</summary>
-        <p>Yes. The cars in each crate and their odds are listed next to the crate in the shop. Finding a car again adds a star, and every car you discover for the first time earns gems.</p>
+        <p>Yes. The cars and parts in each crate and their odds are listed next to the crate in the shop. Finding a car again adds a star, and every car you discover for the first time earns gems.</p>
       </details>
       <details id="faq-languages">
-        <summary>Which languages does the game support?</summary>
-        <p>English, Spanish, German, French and Turkish. The game starts in your phone's language, and you can change it in SETTINGS at any time.</p>
+        <summary>Which languages is the game in?</summary>
+        <p>Turkish, English, Spanish, German, French, Portuguese, Russian and Indonesian. The game opens in your phone's language, and you can switch any time in SETTINGS.</p>
       </details>
       <details id="faq-delete">
         <summary>How do I delete my account and data?</summary>
         <p>In the game, go to PROFILE → ACCOUNT → DELETE MY ACCOUNT (SETTINGS → ACCOUNT AND PRIVACY → GAME ACCOUNT leads to the same place). If you can't open the game, use the form on the <a href="{{link:delete}}">Account &amp; Data Deletion</a> page.</p>
-      </details>
-      <details id="faq-release">
-        <summary>Where can I get it? Is it on iPhone?</summary>
-        <p>Auto Yard is free on Google Play: <a href="{{playUrl}}" rel="noopener">get it on Google Play</a>. The iPhone version comes out on the App Store on December 12, and you can <a href="{{appStoreUrl}}" rel="noopener">pre-order it on the App Store</a> now. Everyone who pre-orders gets the Founder Reward when they open the game on launch day.</p>
       </details>
     </div>
   </div>
@@ -219,7 +301,7 @@
   <div class="wrap narrow">
     <img class="hero-logo" src="{{asset:/assets/img/brand/logo-960.webp}}" width="960" height="198" loading="lazy" decoding="async" alt="" aria-hidden="true">
     <h2 id="final-title">Your garage is waiting</h2>
-    <p>The keys are yours: your first customer is already at the door.</p>
+    <p>The keys are yours: your first customer is at the door and the tuning garage is open.</p>
     {{> cta}}
     {{> share}}
   </div>

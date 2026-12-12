@@ -447,3 +447,197 @@ textarea { resize: vertical; }
 
 /* Etiket (kicker) her bağlamda aynı görünür: bölüm/özellik paragraf kurallarını (renk, boyut) ezer */
 p.kicker.kicker { color: var(--navy-900); font: 800 0.82rem/1.3 var(--font-display); margin: 0 0 0.8rem; }
+
+/* =====================================================================
+   2026-12 MODİFİYE GÜNCELLEMESİ: neon kahraman, önce/sonra, modifiye ızgarası, fragman, oyuncu garajları.
+   Renkler modifiye tanıtım sahnesinden: gece laciverti, mor ve camgöbeği neon.
+   ===================================================================== */
+:root {
+  --night: #12141b;      /* gece asfaltı */
+  --night-2: #1a1d27;
+  --night-line: #2b2f3d;
+}
+
+/* Duyuru şeridi */
+.news-bar {
+  z-index: 2; text-align: center;
+  position: relative; color: var(--navy-900); background: var(--gold-400); border-bottom: 3px solid var(--gold-edge);
+  font: 700 0.98rem/1.35 var(--font-display);
+}
+.news-bar p { margin: 0; padding: 0.55rem 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 0.2rem 0.6rem; }
+.news-bar a { color: var(--navy-900); font-weight: 800; text-decoration-thickness: 2px; white-space: nowrap; }
+.news-bar a:hover { color: var(--navy-600); }
+.news-bar .tag-new { background: var(--navy-800); color: var(--gold-400); box-shadow: none; }
+.tag-new {
+  display: inline-block; padding: 0.12rem 0.55rem; border-radius: 6px; background: var(--gold-400); color: var(--navy-900);
+  font: 800 0.78rem/1.3 var(--font-display); letter-spacing: 0.08em; box-shadow: 0 2px 0 var(--gold-edge);
+}
+
+/* Neon kahraman: arka planda modifiyeli araçlar */
+.hero-neon {
+  position: relative; isolation: isolate; overflow: hidden; color: #fff; background: var(--night);
+  padding: 0 0 clamp(2.6rem, 6vw, 5rem);
+}
+.hero-bg { position: absolute; inset: 0 0 auto 0; height: min(64vw, 560px); z-index: -1; margin: 0; }
+.hero-bg img { width: 100%; height: 100%; object-fit: cover; object-position: 62% 60%; }
+.hero-bg::after {
+  content: ""; position: absolute; inset: 0;
+  background: linear-gradient(180deg, rgb(7 11 34 / 0.15) 0%, rgb(7 11 34 / 0.05) 35%, rgb(7 11 34 / 0.85) 82%, var(--night) 100%);
+}
+.hero-neon .hero-inner { padding-top: min(48vw, 420px); }
+.hero-neon h1, .hero-neon h2 { color: #fff; }
+.hero-neon a:not(.btn):not(.store-badge) { color: var(--gold-400); }
+.hero-neon :focus-visible { outline-color: var(--gold-400); }
+.hero-neon .hero-logo { width: min(78%, 400px); }
+.hero-neon h1 { font-size: clamp(2.1rem, 1.3rem + 3.3vw, 3.7rem); text-shadow: 0 4px 0 #000; margin-bottom: 0.4em; }
+.hero-neon .lead { color: #e3e6ff; font-size: clamp(1.05rem, 1rem + 0.35vw, 1.25rem); max-width: 34em; text-shadow: 0 1px 8px rgb(0 0 0 / 0.6); }
+.hero-neon .chips li { background: rgb(7 11 34 / 0.55); backdrop-filter: blur(6px); }
+.hero-copy { max-width: 640px; }
+@media (min-width: 960px) {
+  .hero-neon { min-height: min(92vh, 820px); display: flex; align-items: center; padding: clamp(3rem, 6vw, 5rem) 0; }
+  .hero-bg { inset: 0; height: auto; }
+  .hero-bg img { object-position: 70% 55%; }
+  .hero-bg::after {
+    background:
+      linear-gradient(90deg, rgb(7 11 34 / 0.97) 0%, rgb(7 11 34 / 0.86) 30%, rgb(7 11 34 / 0.35) 55%, rgb(7 11 34 / 0) 72%),
+      linear-gradient(180deg, rgb(7 11 34 / 0) 70%, var(--night) 100%);
+  }
+  .hero-neon .hero-inner { display: block; padding-top: 0; }
+}
+.neon-kicker {
+  display: inline-flex; align-items: center; gap: 0.5rem; margin: 0 0 1rem; padding: 0.35rem 0.9rem 0.35rem 0.4rem; border-radius: 999px;
+  background: var(--plate); box-shadow: 0 3px 0 var(--plate-edge);
+  font: 800 0.86rem/1.3 var(--font-display); letter-spacing: 0.06em; text-transform: uppercase; color: var(--navy-900);
+}
+
+/* Sayı bandı: 5 kutu */
+.stats ul { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); }
+
+/* ---------- Modifiye bölümü ---------- */
+.mod-section {
+  position: relative; isolation: isolate; color: #e6e8ff; padding: clamp(3.4rem, 8vw, 6rem) 0;
+  background: var(--night);
+}
+.mod-section h2, .mod-section h3 { color: #fff; }
+.mod-section .section-head p:not(.kicker) { color: #c3c7d4; }
+.mod-section a:not(.btn) { color: var(--gold-400); }
+.mod-section :focus-visible { outline-color: var(--gold-400); }
+.neon-title { text-shadow: 0 3px 0 #000; }
+.neon-title .hl-neon { color: var(--gold-400); }
+
+/* Önce / sonra kaydırıcısı (JS yoksa ortadan bölünmüş durağan görüntü) */
+.ba {
+  --pos: 50%;
+  position: relative; margin: 0 auto; max-width: 1040px; border-radius: 22px; overflow: hidden; background: #000;
+  border: 5px solid var(--plate); box-shadow: 0 5px 0 var(--plate-edge), 0 30px 60px rgb(0 0 0 / 0.5);
+  touch-action: pan-y; user-select: none; -webkit-user-select: none;
+}
+.ba-img { position: relative; aspect-ratio: 16 / 9; }
+.ba-img img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; pointer-events: none; }
+.ba-after { clip-path: inset(0 0 0 var(--pos)); }
+.ba-line {
+  position: absolute; top: 0; bottom: 0; left: var(--pos); width: 4px; margin-left: -2px; pointer-events: none;
+  background: #fff; box-shadow: 0 0 0 1px rgb(0 0 0 / 0.25), 0 0 10px rgb(0 0 0 / 0.4);
+}
+.ba-knob {
+  position: absolute; top: 50%; left: 50%; width: 54px; height: 54px; margin: -27px 0 0 -27px; border-radius: 50%;
+  display: grid; place-items: center; background: var(--gold-400); color: var(--navy-900); box-shadow: 0 4px 0 var(--gold-edge), 0 8px 18px rgb(0 0 0 / 0.45);
+}
+.ba-label {
+  position: absolute; top: 14px; padding: 0.25rem 0.75rem; border-radius: 999px; pointer-events: none;
+  font: 800 0.85rem/1.3 var(--font-display); letter-spacing: 0.08em; text-transform: uppercase;
+}
+.ba-label.before { left: 14px; background: var(--plate); color: var(--navy-900); box-shadow: 0 2px 0 var(--plate-edge); }
+.ba-label.after { right: 14px; background: var(--gold-400); color: var(--navy-900); box-shadow: 0 2px 0 var(--gold-edge); }
+.ba input[type="range"] {
+  position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: ew-resize; min-height: 0;
+  -webkit-appearance: none; appearance: none; background: none; border: 0;
+}
+.ba input[type="range"]:focus-visible ~ .ba-line .ba-knob { box-shadow: 0 0 0 4px #fff, 0 8px 18px rgb(0 0 0 / 0.45); }
+.ba figcaption { padding: 0.8rem 1.1rem 0.95rem; background: var(--plate); color: var(--navy-900); font-weight: 700; text-align: center; }
+
+/* Modifiye kategorileri */
+.mod-grid {
+  display: grid; gap: 0.85rem; list-style: none; margin: clamp(2.4rem, 5vw, 3.4rem) 0 0; padding: 0;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr));
+}
+.mod-card {
+  position: relative; display: grid; grid-template-columns: auto 1fr; gap: 0.15rem 0.85rem; align-items: center;
+  padding: 1rem 1.05rem; border-radius: 16px; background: var(--night-2);
+  border: 1px solid var(--night-line); border-top: 4px solid var(--gold-500); transition: transform 0.18s ease;
+}
+.mod-card:hover { transform: translateY(-3px); }
+.mod-card h3 { margin: 0; font-size: 1.12rem; letter-spacing: 0.03em; text-transform: uppercase; }
+.mod-card p { grid-column: 1 / -1; margin: 0.5rem 0 0; color: #b9bdca; font-size: 0.97rem; line-height: 1.5; }
+.mod-count { display: block; color: var(--gold-300); font: 800 0.88rem/1.2 var(--font-display); letter-spacing: 0.02em; }
+.sw { width: 48px; height: 48px; border-radius: 14px; grid-row: span 2; box-shadow: inset 0 0 0 2px rgb(255 255 255 / 0.25), 0 6px 14px rgb(0 0 0 / 0.35); }
+.sw-paint { background: linear-gradient(90deg, #e8322b 50%, #2f8bff 50%) top / 100% 50% no-repeat, linear-gradient(90deg, #ffd447 50%, #2b2f3d 50%) bottom / 100% 50% no-repeat; }
+.sw-spray { background: linear-gradient(90deg, #e8322b 0 20%, #ff9f1a 20% 40%, #ffd447 40% 60%, #3ac46a 60% 80%, #2f8bff 80%); }
+.sw-wrap { background: repeating-linear-gradient(45deg, #111 0 8px, #eee 8px 16px); }
+.sw-rim { background: radial-gradient(circle, #1a1a1a 0 18%, #c9ced6 19% 26%, #6f7682 27% 33%, #e9edf2 34% 58%, #1a1a1a 59% 70%, #33373d 71%); }
+.sw-rimpaint { background: radial-gradient(circle, #222 0 18%, #ffd447 19% 58%, #1a1a1a 59% 70%, #33373d 71%); }
+.sw-tire { background: repeating-conic-gradient(#2a2a2a 0 12deg, #444 12deg 24deg); border-radius: 50%; }
+.sw-caliper { background: radial-gradient(circle at 50% 50%, #555 0 30%, transparent 31%), linear-gradient(135deg, #ff3b30, #b80f0a); }
+.sw-stance { background: repeating-linear-gradient(0deg, #ffd447 0 5px, #1f2433 5px 10px); }
+.sw-glass { background: linear-gradient(135deg, rgb(255 255 255 / 0.5), rgb(20 24 40 / 0.95) 60%); }
+.sw-lights { background: radial-gradient(circle at 30% 50%, #e9f6ff 0 18%, transparent 20%), radial-gradient(circle at 72% 50%, #ff2a2a 0 16%, transparent 18%), #15182b; }
+.sw-neon { background: #15182b; box-shadow: inset 0 -10px 0 -4px #ff4fd8, inset 0 0 0 2px rgb(255 255 255 / 0.25); }
+.sw-plate { background: linear-gradient(#fff, #fff) center / 80% 36% no-repeat, linear-gradient(90deg, #1d48c6 0 18%, transparent 18%) center / 80% 36% no-repeat, #2b2f45; }
+
+/* Dükkân + performans kartları */
+.mod-duo { display: grid; gap: 1rem; margin-top: 1rem; }
+@media (min-width: 860px) { .mod-duo { grid-template-columns: 1fr 1fr; } }
+.mod-panel {
+  border-radius: 18px; padding: clamp(1.3rem, 3vw, 1.9rem); background: var(--night-2);
+  border: 1px solid var(--night-line);
+}
+.mod-panel h3 { font-size: clamp(1.35rem, 1.15rem + 0.8vw, 1.75rem); margin-bottom: 0.4rem; }
+.mod-panel > p { color: #b9bdca; }
+.mod-panel .ticks li { color: #eef0ff; font-weight: 700; }
+
+
+/* Her yerde görünür */
+.everywhere {
+  margin-top: 1rem; border-radius: 18px; padding: clamp(1.3rem, 3vw, 1.8rem);
+  background: var(--plate); color: var(--navy-900); box-shadow: 0 4px 0 var(--plate-edge);
+}
+.mod-section .everywhere h3 { margin: 0 0 0.25rem; font-size: clamp(1.3rem, 1.1rem + 0.8vw, 1.7rem); color: var(--navy-800); }
+.everywhere > p { margin: 0 0 1rem; color: #4a4f5e; }
+.everywhere ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.6rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); }
+.everywhere li { display: flex; align-items: center; gap: 0.7rem; padding: 0.7rem 0.9rem; border-radius: 14px; background: #fff; box-shadow: 0 2px 0 var(--plate-edge); font: 700 1rem/1.3 var(--font-display); color: var(--navy-900); }
+.everywhere li svg { flex: none; color: var(--navy-600); }
+
+/* Fragman */
+.trailer .device { max-width: 980px; margin: 0 auto; transform: none; }
+.trailer .section-head { margin-bottom: clamp(1.6rem, 3vw, 2.4rem); }
+
+/* Oyuncu garajları */
+.garages { padding: clamp(3rem, 7vw, 5.5rem) 0; }
+.pano { margin: 0 0 1rem; border-radius: 22px; overflow: hidden; box-shadow: 0 0 0 4px rgb(255 194 58 / 0.9), 0 24px 50px rgb(0 0 0 / 0.45); }
+.pano img { width: 100%; aspect-ratio: 32 / 9; object-fit: cover; }
+@media (max-width: 700px) {
+  .pano { overflow-x: auto; scrollbar-width: none; }
+  .pano img { width: 220%; max-width: none; }
+}
+.garage-grid { display: grid; gap: 1rem; list-style: none; margin: 0; padding: 0; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
+.garage-grid figure { margin: 0; border-radius: 18px; overflow: hidden; background: var(--navy-950); box-shadow: 0 0 0 3px rgb(255 255 255 / 0.12), 0 18px 34px rgb(0 0 0 / 0.4); }
+.garage-grid img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; transition: transform 0.5s ease; }
+.garage-grid figure:hover img { transform: scale(1.04); }
+.garage-grid figcaption { padding: 0.7rem 1rem 0.85rem; font: 700 1rem/1.35 var(--font-display); color: #fff; }
+.garages-note { margin: 1.4rem auto 0; max-width: 760px; text-align: center; color: #dfe6ff; }
+
+/* Kaydırınca beliren öğeler (yalnız JS açıksa ve hareket azaltma yoksa) */
+.js-reveal [data-reveal] { opacity: 0; transform: translateY(26px); transition: opacity 0.7s ease, transform 0.7s cubic-bezier(.2,.7,.2,1); }
+.js-reveal [data-reveal].is-in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) { .js-reveal [data-reveal] { opacity: 1; transform: none; } .mod-card:hover { transform: none; } .garage-grid figure:hover img { transform: none; } }
+
+/* Mağaza rozetleri: koyu zeminde hafif ışıltı */
+.hero-neon .store-badge, .mod-section .store-badge { box-shadow: 0 0 0 1px rgb(255 255 255 / 0.08), 0 10px 26px rgb(0 0 0 / 0.45); }
+.hero-neon .cta-note { color: #c9d4ff; }
+@media (max-width: 600px) {
+  .mod-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.6rem; }
+  .mod-card { grid-template-columns: 1fr; padding: 0.85rem; gap: 0.1rem; }
+  .mod-card .sw { grid-row: auto; width: 40px; height: 40px; border-radius: 12px; margin-bottom: 0.45rem; }
+  .mod-card h3 { font-size: 1rem; }
+  .mod-card p { font-size: 0.88rem; margin-top: 0.3rem; }
+}

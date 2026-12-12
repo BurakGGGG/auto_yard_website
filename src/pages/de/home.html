@@ -1,24 +1,24 @@
-<!--meta {"updated": "2026-12-02", "title": "Auto Yard", "description": "Auto Yard: Repariere Autos in deiner Werkstatt in der Stadt, rette Klassiker vom Schrottplatz und gewinne Drag-Rennen. Kostenloses Werkstattspiel für Android."} -->
-<section class="hero rays">
+<!--meta {"updated": "2026-12-12", "title": "Auto Yard", "description": "Auto Yard: Repariere Autos in deiner Werkstatt, bau sie in der Tuning-Werkstatt um und gewinne Drag-Rennen. Gratis für Android und iPhone."} -->
+<div class="news-bar">
+  <p><span class="tag-new">NEU</span> Die Tuning-Werkstatt ist offen, und Auto Yard gibt es jetzt auch fürs iPhone! <a href="#tuning">Zum Tuning →</a></p>
+</div>
+
+<section class="hero-neon">
+  {{> hero-bg}}
   <div class="wrap hero-inner">
     <div class="hero-copy">
-      <img class="hero-logo" src="{{asset:/assets/img/brand/logo-960.webp}}" width="960" height="198" alt="Logo von Auto Yard: blaue AUTO- und gelbe YARD-Buchstaben neben einem qualmenden Reifen" fetchpriority="high">
-      <h1>Bau deine Werkstatt, <span class="hl">repariere Autos</span>, siege auf der Strecke!</h1>
-      <p class="lead">Repariere die Autos von Kunden, die aus dem Stadtverkehr bei dir rechts ranfahren, bring Klassiker vom Schrottplatz wieder auf die Straße und lass deine Gegner auf der Drag-Strecke mit perfekt getimten Gangwechseln hinter dir. Bau deine Werkstatt mit jedem Gewinn aus und gestalte die Werkstatt deiner Träume.</p>
+      <p class="neon-kicker"><span class="tag-new">NEU</span> Großes Update: Tuning</p>
+      <img class="hero-logo" src="{{asset:/assets/img/brand/logo-960.webp}}" width="960" height="198" alt="Logo von Auto Yard: blaue AUTO- und gelbe YARD-Buchstaben neben einem qualmenden Reifen">
+      <h1>Bau deine Werkstatt, repariere Autos, <span class="hl">lass sie glänzen!</span></h1>
+      <p class="lead">Repariere die Autos deiner Kunden, rette Klassiker vom Schrottplatz und bau dein Auto dann in der Tuning-Werkstatt um: Lack, Folierung, Felgen, Stance, Neon. Schalte auf der Drag-Strecke genau richtig und mach deine Werkstatt zur coolsten der Stadt.</p>
       {{> cta}}
       <ul class="chips">
         <li>{{> chip-check}}Kostenlos</li>
         <li>{{> chip-check}}Android 7.0+</li>
-        <li>{{> chip-check}}Deutsch · English · Español · Français · Türkçe</li>
+        <li>{{> chip-check}}iPhone · iOS 15+</li>
+        <li>{{> chip-check}}8 Sprachen</li>
         <li>{{> chip-check}}Als Gast spielen</li>
       </ul>
-    </div>
-    <div class="device" data-video>
-      <div class="screen">
-        <img src="{{asset:/assets/img/poster/poster-1280.webp}}" srcset="{{asset:/assets/img/poster/poster-640.webp}} 640w, {{asset:/assets/img/poster/poster-960.webp}} 960w, {{asset:/assets/img/poster/poster-1280.webp}} 1280w" sizes="(min-width: 960px) 560px, 92vw" width="1280" height="720" alt="Szene aus dem Spiel: Autos werden auf Hebebühnen in einer Werkstatt mit Backsteinwänden repariert">
-        <video muted loop playsinline preload="none" data-src="{{asset:/assets/video/tanitim-720.mp4}}" data-src-small="{{asset:/assets/video/tanitim-480.mp4}}" aria-label="{{t.video_label}}" hidden></video>
-      </div>
-      {{> video-toggle}}
     </div>
   </div>
 </section>
@@ -27,14 +27,85 @@
 <section class="stats" aria-label="Auto Yard in Zahlen">
   <div class="wrap">
     <ul>
-      <li><strong>74</strong><span>Autos, die du besitzen kannst</span></li>
+      <li><strong>80</strong><span>Autos, die du besitzen kannst</span></li>
+      <li><strong>294</strong><span>Tuning-Teile</span></li>
+      <li><strong>492</strong><span>Deko-Objekte</span></li>
       <li><strong>28</strong><span>Klassiker zum Restaurieren</span></li>
-      <li><strong>263</strong><span>Deko-Objekte</span></li>
       <li><strong>99</strong><span>Level</span></li>
     </ul>
   </div>
 </section>
 <div class="hazard" aria-hidden="true"></div>
+
+<section class="mod-section" id="tuning" aria-labelledby="tuning-titel">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker kicker-neon">Neu · Tuning-Werkstatt</p>
+      <h2 id="tuning-titel" class="neon-title">Bau dein Auto <span class="hl-neon">komplett neu</span></h2>
+      <p>Das zweite Rolltor der Werkstatt ist offen: Dahinter wartet eine ganze Tuning-Halle mit Drehteller, Teileregalen und Kisten. Zieh den Regler und sieh den Unterschied.</p>
+    </div>
+
+    {{> before-after}}
+
+    <ul class="mod-grid" data-reveal>
+      <li class="mod-card"><span class="sw sw-paint" aria-hidden="true"></span><h3>Lack</h3><span class="mod-count">106 Farben</span><p>Glanz-, Metallic-, Matt- und Perlmutt-Lack.</p></li>
+      <li class="mod-card"><span class="sw sw-spray" aria-hidden="true"></span><h3>Zauberspray</h3><span class="mod-count">Jede Farbe</span><p>Such dir deine eigene Farbe am Farbrad aus und sprüh sie auf.</p></li>
+      <li class="mod-card"><span class="sw sw-wrap" aria-hidden="true"></span><h3>Folierung</h3><span class="mod-count">34 Folien</span><p>GT-Streifen, Karo, JDM-Tape, Camouflage, Carbon, Tiger.</p></li>
+      <li class="mod-card"><span class="sw sw-rim" aria-hidden="true"></span><h3>Felgen</h3><span class="mod-count">44 Felgen</span><p>Mach die Felgen Zoll für Zoll größer oder kleiner.</p></li>
+      <li class="mod-card"><span class="sw sw-rimpaint" aria-hidden="true"></span><h3>Felgenlack</h3><span class="mod-count">29 Farben</span><p>Alu, Glanz, Matt, eloxiert und legendäres Chrom.</p></li>
+      <li class="mod-card"><span class="sw sw-caliper" aria-hidden="true"></span><h3>Bremssättel</h3><span class="mod-count">22 Farben</span><p>Bremssättel, die hinter den Felgen leuchten.</p></li>
+      <li class="mod-card"><span class="sw sw-tire" aria-hidden="true"></span><h3>Reifen</h3><span class="mod-count">Semi-Slick · Gelände</span><p>Rennreifen oder grobstollige Geländereifen.</p></li>
+      <li class="mod-card"><span class="sw sw-stance" aria-hidden="true"></span><h3>Stance</h3><span class="mod-count">5 Gewindefahrwerke</span><p>Leg das Auto tief und gib den Rädern Sturz.</p></li>
+      <li class="mod-card"><span class="sw sw-glass" aria-hidden="true"></span><h3>Scheibentönung</h3><span class="mod-count">4 Stufen</span><p>Von leicht getönt bis Limousinen-Schwarz.</p></li>
+      <li class="mod-card"><span class="sw sw-lights" aria-hidden="true"></span><h3>Scheinwerfer & Rücklichter</h3><span class="mod-count">14 vorn · 8 hinten</span><p>Xenon, Eisblau, getönte Rücklichter, Rubin-LED…</p></li>
+      <li class="mod-card"><span class="sw sw-neon" aria-hidden="true"></span><h3>Neon</h3><span class="mod-count">8 Unterbodenneons</span><p>Regenbogen- und Lauflicht-Neons sind legendär.</p></li>
+      <li class="mod-card"><span class="sw sw-plate" aria-hidden="true"></span><h3>Kennzeichen</h3><span class="mod-count">18 Kennzeichen</span><p>Schreib deinen eigenen Text darauf.</p></li>
+    </ul>
+
+    <div class="mod-duo" data-reveal>
+      <div class="mod-panel">
+        <h3>Der Tuning-Shop</h3>
+        <p>Kauf Teile mit Spielgeld im AUTOTEILE-Shop und bau sie in deiner Tuning-Halle ein.</p>
+        <ul class="ticks">
+          <li>Drehteller: dreh das Auto mit dem Finger und sieh es dir von allen Seiten an</li>
+          <li>Angebot des Tages: jeden Tag bis zu 30 % Rabatt auf 3 Teile</li>
+          <li>Teilekisten: epische und legendäre Teile, Chancen offen angezeigt</li>
+          <li>Ausgebaute Felgen, Reifen und Neons kommen zurück ins Inventar</li>
+        </ul>
+      </div>
+      <div class="mod-panel">
+        <h3>Leistung</h3>
+        <p>Leistung zählt genauso wie die Optik: 30 Teile pro Auto für Motor, Turbo, Ansaugung, Getriebe, Reifen und Karosserie.</p>
+        <ul class="ticks">
+          <li>5 Stufen von Straße bis Legende, dein Auto steigt eine Klasse auf</li>
+          <li>Live-Prüfstand: Leistungskurve vorher und nachher</li>
+          <li>Vergaser für Klassiker, Akku-Teile für E-Autos</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="everywhere" data-reveal>
+      <h3>Dein Tuning sieht man überall</h3>
+      <p>Das Auto, in das du Arbeit gesteckt hast, bleibt nicht nur in deiner Werkstatt.</p>
+      <ul>
+        <li>{{> icon-garage}}Wenn Freunde deine Werkstatt besuchen</li>
+        <li>{{> icon-flag}}Wenn du auf der Drag-Strecke ihr Gegner bist</li>
+        <li>{{> icon-eye}}Wenn dein Rennen in der Rangliste angesehen wird</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt trailer" aria-labelledby="trailer-titel">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker">Trailer</p>
+      <h2 id="trailer-titel">Auto Yard in 36 Sekunden</h2>
+      <p>Werkstätten, Reparaturen, vom Schrott zur Legende, Tuning und die Drag-Strecke: alles direkt aus dem Spiel.</p>
+    </div>
+    {{> trailer}}
+  </div>
+</section>
 
 <section class="section" id="funktionen" aria-labelledby="funktionen-titel">
   <div class="wrap">
@@ -44,20 +115,20 @@
       <p>Reparaturbetrieb, Schrottplatz, Tuningschmiede, Drag-Strecke und deine Freunde: alles in derselben Stadt.</p>
     </div>
     <ul class="feature-list">
-      <li class="feature">
+      <li class="feature" data-reveal>
         <figure class="shot"><img src="{{asset:/assets/img/shots/tamir-de-1280.webp}}" srcset="{{asset:/assets/img/shots/tamir-de-640.webp}} 640w, {{asset:/assets/img/shots/tamir-de-1280.webp}} 1280w" sizes="(min-width: 900px) 600px, 92vw" width="1280" height="775" loading="lazy" decoding="async" alt="Stadtansicht: Vor einer dekorierten Werkstatt wird ein Volkan Passage B5 repariert, daneben das Reparaturfenster"></figure>
         <div>
           <p class="kicker">Reparatur</p>
           <h3>Die Kunden kommen direkt aus dem Verkehr</h3>
-          <p>Ein Auto mit Panne fährt rechts ran; du tippst es an und holst es auf die Hebebühne. Motor, Bremsen, Reifen, Karosserie, Polster… Ist der Auftrag erledigt, tippst du auf die ₺-Blase und kassierst. Wartende Kunden werden ungeduldig: Lässt du sie zu lange warten, hupen sie und fahren davon!</p>
+          <p>Ein Auto mit Panne fährt rechts ran; du tippst es an und holst es auf die Hebebühne. Motor, Bremsen, Reifen, Karosserie, Polster… Ist der Auftrag erledigt, tippst du auf die Geldblase und kassierst. Wartende Kunden werden ungeduldig: Lässt du sie zu lange warten, hupen sie und fahren davon!</p>
           <ul class="ticks">
             <li>7 Auftragsarten: vom schnellen Reifenwechsel bis zur Bremsenüberholung</li>
-            <li>3 versetzbare Hebebühnen, 4 Werkstattgrößen, Upgrades für schnellere Reparaturen</li>
+            <li>Versetzbare Hebebühnen, eine wachsende Werkstatt, Upgrades für schnellere Reparaturen</li>
             <li>10 Werkstatt-Ränge und 99 Level</li>
           </ul>
         </div>
       </li>
-      <li class="feature">
+      <li class="feature" data-reveal>
         <figure class="shot"><img src="{{asset:/assets/img/shots/hurdalik-de-1280.webp}}" srcset="{{asset:/assets/img/shots/hurdalik-de-640.webp}} 640w, {{asset:/assets/img/shots/hurdalik-de-1280.webp}} 1280w" sizes="(min-width: 900px) 600px, 92vw" width="1280" height="775" loading="lazy" decoding="async" alt="Schrottplatz: Schrotthaufen, ein Kran, ein Wasserturm und rostige Oldtimer"></figure>
         <div>
           <p class="kicker">Schrottplatz</p>
@@ -65,17 +136,17 @@
           <p>Auf dem Schrottplatz auf der Karte warten rostige Klassiker auf dich. Durchwühl die Haufen, sammle Teile von der Schraube bis zum Kolben und bitte einen Freund um das Teil, das dir noch fehlt. Das Wrack auf deiner Hebebühne wird Schritt für Schritt zum glänzenden Klassiker.</p>
           <ul class="ticks">
             <li>28 Klassiker: vom Anadur A-67 bis zum Lambertini Miruna</li>
-            <li>Jeden Tag 3 neue Autos, Haufen füllen sich in 8 Stunden wieder auf</li>
+            <li>Jeden Tag neue Autos, Haufen füllen sich mit der Zeit wieder auf</li>
             <li>Eine eigene Karte mit Meister Necati, seinem Lehrling Cemo und eigener Musik</li>
           </ul>
         </div>
       </li>
-      <li class="feature">
+      <li class="feature" data-reveal>
         <figure class="shot"><img src="{{asset:/assets/img/shots/drag-de-1280.webp}}" srcset="{{asset:/assets/img/shots/drag-de-640.webp}} 640w, {{asset:/assets/img/shots/drag-de-1280.webp}} 1280w" sizes="(min-width: 900px) 600px, 92vw" width="1280" height="775" loading="lazy" decoding="async" alt="Drag-Strecke: zwei Sportwagen an der Startampel, in der Ecke der Drehzahlmesser"></figure>
         <div>
           <p class="kicker">Drag-Strecke</p>
           <h3>Erwisch den Start, schalte im richtigen Moment</h3>
-          <p>Auf der 300-Meter-Strecke gibt es kein Lenkrad, nur Können: Starte genau dann, wenn die Ampel umspringt, und schalte, sobald die Nadel im grünen Bereich ist. Deine Gegner werden passend zu deinem Auto ausgewählt; verlierst du, hast du eine Revanche.</p>
+          <p>Auf der Strecke gibt es kein Lenkrad, nur Können: Starte genau dann, wenn die Ampel umspringt, und schalte, sobald die Nadel im grünen Bereich ist. Deine Gegner werden passend zu deinem Auto ausgewählt; verlierst du, hast du eine Revanche.</p>
           <ul class="ticks">
             <li>Realistisches Getriebemodell, perfekter Start und perfekte Gangwechsel</li>
             <li>Ein Rekord für jedes Auto und ein Geisterauto mit deinem Rekordtempo</li>
@@ -83,33 +154,20 @@
           </ul>
         </div>
       </li>
-      <li class="feature">
-        <figure class="shot"><img src="{{asset:/assets/img/shots/modifiye-de-1280.webp}}" srcset="{{asset:/assets/img/shots/modifiye-de-640.webp}} 640w, {{asset:/assets/img/shots/modifiye-de-1280.webp}} 1280w" sizes="(min-width: 900px) 600px, 92vw" width="1280" height="775" loading="lazy" decoding="async" alt="Tuning-Werkstatt: Motorteile, ein Prüfstanddiagramm und Leistungsbalken für vorher und nachher"></figure>
-        <div>
-          <p class="kicker">Tuning</p>
-          <h3>Bring dein Auto eine Klasse höher</h3>
-          <p>Motor, Turbo, Luftzufuhr, Getriebe, Reifen und Karosserie: 30 Teile für jedes Auto. Der Prüfstand zeigt dir den Unterschied zwischen vorher und nachher sofort, und mit den richtigen Teilen steigt dein Auto in die nächste Klasse auf.</p>
-          <ul class="ticks">
-            <li>6 Kategorien, 5 Stufen von Straße bis Legende</li>
-            <li>Vergaser für Klassiker, Akku-Teile für E-Autos</li>
-            <li>Live-Prüfstand mit Leistungskurve</li>
-          </ul>
-        </div>
-      </li>
-      <li class="feature">
+      <li class="feature" data-reveal>
         <figure class="shot"><img src="{{asset:/assets/img/shots/dekor-de-1280.webp}}" srcset="{{asset:/assets/img/shots/dekor-de-640.webp}} 640w, {{asset:/assets/img/shots/dekor-de-1280.webp}} 1280w" sizes="(min-width: 900px) 600px, 92vw" width="1280" height="775" loading="lazy" decoding="async" alt="Werkstatt-Editor: Boden mit Raster, Objektkategorien und Ausstattung für die Werkstatt"></figure>
         <div>
           <p class="kicker">Deko</p>
           <h3>Gestalte die Werkstatt deiner Träume</h3>
-          <p>Streich den Boden Fliese für Fliese, zieh Innenwände hoch, häng Schilder und Poster auf. Ein Whirlpool, ein riesiges Aquarium, sogar ein eigener Hubschrauber… Stell deine Autos in der Werkstatt aus, damit Freunde sie bei ihrem Besuch sehen.</p>
+          <p>Streich den Boden Fliese für Fliese, zieh Innenwände hoch, häng Schilder und Poster auf. Ein Whirlpool, ein riesiges Aquarium, Katzen, sogar ein eigener Hubschrauber… Stell deine Autos in der Werkstatt aus, damit Freunde sie bei ihrem Besuch sehen.</p>
           <ul class="ticks">
-            <li>263 Objekte: Werkstatt, Wohnbereich, Hof, Pflanzen, Luxus</li>
+            <li>492 Objekte: Werkstatt, Wohnbereich, Hof, Pflanzen, Luxus</li>
             <li>Boden Fliese für Fliese streichen, Innenwände und Wandverkleidungen</li>
             <li>Deko steigert auch deinen Werkstattwert</li>
           </ul>
         </div>
       </li>
-      <li class="feature">
+      <li class="feature" data-reveal>
         <figure class="shot"><img src="{{asset:/assets/img/shots/arkadaslar-de-1280.webp}}" srcset="{{asset:/assets/img/shots/arkadaslar-de-640.webp}} 640w, {{asset:/assets/img/shots/arkadaslar-de-1280.webp}} 1280w" sizes="(min-width: 900px) 600px, 92vw" width="1280" height="775" loading="lazy" decoding="async" alt="Freunde-Bildschirm: Freundeskarten mit Avataren, Vitrinenautos und Statistiken"></figure>
         <div>
           <p class="kicker">Freunde</p>
@@ -122,7 +180,7 @@
           </ul>
         </div>
       </li>
-      <li class="feature">
+      <li class="feature" data-reveal>
         <figure class="shot"><img src="{{asset:/assets/img/shots/kasa-de-1280.webp}}" srcset="{{asset:/assets/img/shots/kasa-de-640.webp}} 640w, {{asset:/assets/img/shots/kasa-de-1280.webp}} 1280w" sizes="(min-width: 900px) 600px, 92vw" width="1280" height="775" loading="lazy" decoding="async" alt="Shop im Autohaus: Liste der Kisten, eine Super-Kiste auf der Drehscheibe und die Chancen der einzelnen Autos"></figure>
         <div>
           <p class="kicker">Sammlung</p>
@@ -139,11 +197,27 @@
   </div>
 </section>
 
-<section class="cars-section rays" id="autos" aria-labelledby="autos-titel">
+<section class="garages rays" aria-labelledby="werkstaetten-titel">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker">Von Spielern</p>
+      <h2 id="werkstaetten-titel">Werkstätten unserer Spieler</h2>
+      <p>Diese Bilder stammen aus echten Spielerwerkstätten: Neon-Showrooms, Karoböden, randvolle Sammlungen. Wie wird deine aussehen?</p>
+    </div>
+    <figure class="pano" data-reveal><img src="{{asset:/assets/img/garages/panorama-1920.webp}}" srcset="{{asset:/assets/img/garages/panorama-960.webp}} 960w, {{asset:/assets/img/garages/panorama-1920.webp}} 1920w" sizes="(min-width: 1180px) 1124px, (min-width: 701px) 94vw, 220vw" width="1920" height="540" loading="lazy" decoding="async" alt="Panorama: eine riesige Werkstatt mit Holzboden und einer Sammlung aus Dutzenden bunter Autos, daneben Hebebühnen"></figure>
+    <ul class="garage-grid" data-reveal>
+      <li><figure><img src="{{asset:/assets/img/garages/garaj-neon-960.webp}}" srcset="{{asset:/assets/img/garages/garaj-neon-640.webp}} 640w, {{asset:/assets/img/garages/garaj-neon-960.webp}} 960w" sizes="(min-width: 1100px) 360px, (min-width: 700px) 46vw, 92vw" width="1280" height="720" loading="lazy" decoding="async" alt="Werkstatt mit Glas-Showroom: getunte Autos mit Unterbodenneon, ein Garten mit Teich und eine Straße in der Ecke"><figcaption>Neon-Showroom</figcaption></figure></li>
+      <li><figure><img src="{{asset:/assets/img/garages/garaj-sergi-960.webp}}" srcset="{{asset:/assets/img/garages/garaj-sergi-640.webp}} 640w, {{asset:/assets/img/garages/garaj-sergi-960.webp}} 960w" sizes="(min-width: 1100px) 360px, (min-width: 700px) 46vw, 92vw" width="1280" height="720" loading="lazy" decoding="async" alt="Getunte Autos auf rotem und kariertem Boden, daneben eine Lounge mit Sofas und ein Weihnachtsbaum"><figcaption>Ausstellung auf Karoboden</figcaption></figure></li>
+      <li><figure><img src="{{asset:/assets/img/garages/garaj-tugla-960.webp}}" srcset="{{asset:/assets/img/garages/garaj-tugla-640.webp}} 640w, {{asset:/assets/img/garages/garaj-tugla-960.webp}} 960w" sizes="(min-width: 1100px) 360px, (min-width: 700px) 46vw, 92vw" width="1280" height="720" loading="lazy" decoding="async" alt="Backsteinwerkstatt: drinnen Hebebühne und Karoboden, im Hof Oldtimer und Rasen"><figcaption>Backsteinwerkstatt mit Oldtimer-Hof</figcaption></figure></li>
+    </ul>
+  </div>
+</section>
+
+<section class="cars-section section-alt" id="autos" aria-labelledby="autos-titel">
   <div class="wrap section-head">
     <p class="kicker">Autos</p>
-    <h2 id="autos-titel">74 Autos von 36 Marken</h2>
-    <p>Vom Tofan Şahan bis zum Togra TX-10, vom Anadur A-67 bis zum Ferrazzi 488 Pisto – alle mit realistischen Leistungsdaten. Wisch durch und sieh dir alle an.</p>
+    <h2 id="autos-titel">80 Autos von 37 Marken</h2>
+    <p>Vom Tofan Şahan bis zum Togra TX-10, vom Anadur A-67 bis zum Ferrazzi 488 Pisto – alle mit realistischen Leistungsdaten und alle bereit fürs Tuning. Wisch durch und sieh dir alle an.</p>
   </div>
   <ul class="car-strip" tabindex="0" aria-labelledby="autos-titel">
     {{> cars-de}}
@@ -151,7 +225,7 @@
   <p class="wrap cars-note">In der Stadt gibt es auch Polizeiautos: Die Verfolgungsjagden kannst du dir ansehen, besitzen kannst du sie aber nicht.</p>
 </section>
 
-<section class="section section-alt" aria-labelledby="mehr-titel">
+<section class="section" aria-labelledby="mehr-titel">
   <div class="wrap">
     <div class="section-head">
       <p class="kicker">Und noch mehr</p>
@@ -159,57 +233,65 @@
     </div>
     <ul class="more-grid">
       <li class="more-card"><span class="more-icon" aria-hidden="true">{{> icon-city}}</span><h3>Eine Stadt voller Leben</h3><p>Ampeln, Verfolgungsjagden mit heulenden Polizeisirenen, ein Plakat am Autohaus, das jeden Tag wechselt, Vogelgezwitscher und Hupen in der Ferne.</p></li>
-      <li class="more-card"><span class="more-icon" aria-hidden="true">{{> icon-target}}</span><h3>Aufgaben und Erfolge</h3><p>Jeden Tag 5 und jede Woche 5 Aufgaben, deren Schwierigkeit sich an deine Spielweise anpasst. In 22 Erfolgen warten 85 Sterne auf dich.</p></li>
+      <li class="more-card"><span class="more-icon" aria-hidden="true">{{> icon-target}}</span><h3>Aufgaben und Erfolge</h3><p>Neue tägliche und wöchentliche Aufgaben, die sich an deine Spielweise anpassen, dazu Erfolge voller Sterne.</p></li>
       <li class="more-card"><span class="more-icon" aria-hidden="true">{{> icon-camera}}</span><h3>Foto- und Kinomodus</h3><p>Blende die Oberfläche aus, lass die Kamera frei und mach ein Foto deiner Werkstatt mit Logo – oder schau der Stadt im Kinomodus zu.</p></li>
-      <li class="more-card"><span class="more-icon" aria-hidden="true">{{> icon-cloud}}</span><h3>Cloud-Spielstand</h3><p>Meldest du dich mit Google, Facebook oder einem E-Mail-Code an, wird dein Fortschritt in der Cloud gesichert und geht auch bei einem Handywechsel nicht verloren. Du kannst aber auch einfach als Gast spielen.</p></li>
+      <li class="more-card"><span class="more-icon" aria-hidden="true">{{> icon-cloud}}</span><h3>Cloud-Spielstand</h3><p>Meldest du dich mit Google, Apple, Facebook oder einem E-Mail-Code an, wird dein Fortschritt in der Cloud gesichert und geht auch bei einem Handywechsel nicht verloren. Du kannst aber auch einfach als Gast spielen.</p></li>
       <li class="more-card"><span class="more-icon" aria-hidden="true">{{> icon-shield}}</span><h3>Faires Spiel</h3><p>Werbung startet nur, wenn du auf WERBUNG ANSEHEN tippst, und gibt nie Juwelen. Die Chancen der Kisten stehen klar sichtbar im Shop.</p></li>
-      <li class="more-card"><span class="more-icon" aria-hidden="true">{{> icon-music}}</span><h3>Eigene Musik</h3><p>Drei eigens für das Spiel komponierte Musikthemen für Werkstatt, Drag-Strecke und Schrottplatz; auch die Geräusche der Stadt und die Polizeisirenen werden im Spiel erzeugt.</p></li>
+      <li class="more-card"><span class="more-icon" aria-hidden="true">{{> icon-music}}</span><h3>Eigene Musik</h3><p>Eigens komponierte Musik für Werkstatt, Drag-Strecke und Schrottplatz; auch die Geräusche der Stadt und die Polizeisirenen werden im Spiel erzeugt.</p></li>
     </ul>
   </div>
 </section>
 
-<section class="section" id="faq" aria-labelledby="faq-titel">
+<section class="section section-alt" id="faq" aria-labelledby="faq-titel">
   <div class="wrap">
     <div class="section-head">
       <p class="kicker">FAQ</p>
       <h2 id="faq-titel">Häufige Fragen</h2>
     </div>
     <div class="faq">
+      <details id="faq-start">
+        <summary>Wo kann ich es laden? Gibt es das fürs iPhone?</summary>
+        <p>Ja! Auto Yard ist kostenlos bei Google Play und im App Store: <a href="{{playUrl}}" rel="noopener">bei Google Play laden</a> oder <a href="{{appStoreUrl}}" rel="noopener">im App Store laden</a>. Meldest du dich mit demselben Konto an, nimmst du deinen Fortschritt auf beide Handys mit.</p>
+      </details>
       <details id="faq-kostenlos">
         <summary>Ist Auto Yard kostenlos?</summary>
-        <p>Ja, Herunterladen und Spielen sind kostenlos. Über Google Play kannst du optionale Juwelenpakete kaufen, aber Juwelen verdienst du auch im Spiel (beim Levelaufstieg, beim täglichen Login und mit Aufgaben) – kaufen musst du nichts.</p>
+        <p>Ja, Herunterladen und Spielen sind kostenlos. Über Google Play oder den App Store kannst du optionale Juwelenpakete kaufen, aber Juwelen verdienst du auch im Spiel (beim Levelaufstieg, beim täglichen Login und mit Aufgaben) – kaufen musst du nichts.</p>
+      </details>
+      <details id="faq-tuning">
+        <summary>Wie bekomme ich Tuning-Teile?</summary>
+        <p>Du kaufst sie mit Spielgeld im AUTOTEILE-Shop deiner Tuning-Halle; jeden Tag sind 3 Teile im Angebot. Epische und legendäre Teile sowie Neons gibt es aus Teilekisten, die Chancen stehen neben jeder Kiste. Mit dem ZAUBERSPRAY wählst du für Juwelen jede beliebige Farbe. Ausgebaute Felgen, Reifen, Tönungen, Scheinwerfer, Rücklichter, Neons und Kennzeichen kommen zurück ins Inventar; Lack, Folien sowie Felgen- und Bremssattellack werden beim Auftragen verbraucht.</p>
+      </details>
+      <details id="faq-sichtbar">
+        <summary>Sehen meine Freunde mein getuntes Auto?</summary>
+        <p>Ja. Freunde, die deine Werkstatt besuchen, Spieler, die dir auf der Drag-Strecke zugelost werden, und alle, die sich dein Rennen in der Rangliste ansehen, sehen dein Auto mit Lack, Felgen, Neon und Stance. Ihr braucht nur beide eine aktuelle Version des Spiels.</p>
       </details>
       <details id="faq-werbung">
         <summary>Gibt es im Spiel Werbung?</summary>
-        <p>Nur optionale Belohnungswerbung. Werbung startet nur, wenn du auf WERBUNG ANSEHEN tippst; dafür wird dein Rennpreis verdoppelt oder die Restzeit einer langen Reparatur halbiert. Es gibt keine Zwischen- oder Bannerwerbung, Werbung gibt nie Juwelen, und du kannst höchstens 12 Werbevideos am Tag ansehen.</p>
+        <p>Nur optionale Belohnungswerbung. Werbung startet nur, wenn du auf WERBUNG ANSEHEN tippst; dafür wird dein Rennpreis verdoppelt oder die Restzeit einer langen Reparatur halbiert. Es gibt keine Zwischen- oder Bannerwerbung, und Werbung gibt nie Juwelen.</p>
       </details>
       <details id="faq-handys">
-        <summary>Auf welchen Handys läuft das Spiel?</summary>
-        <p>Auf Handys mit Android 7.0 oder neuer und 64 Bit (arm64). Das Spiel wählt die Grafikeinstellung passend zu deinem Handy selbst; in den EINSTELLUNGEN kannst du sie ändern und den Akkusparmodus einschalten.</p>
+        <summary>Auf welchen Handys läuft es?</summary>
+        <p>Auf Android-Handys ab Android 7.0 mit 64 Bit (arm64) und auf iPhones ab iOS 15. Das Spiel wählt die Grafikeinstellungen passend zu deinem Handy; in den EINSTELLUNGEN kannst du sie ändern und den Energiesparmodus einschalten.</p>
       </details>
       <details id="faq-konto">
         <summary>Brauche ich ein Konto?</summary>
-        <p>Nein, du kannst als Gast spielen. Meldest du dich mit Google, Facebook oder einem E-Mail-Code an, wird dein Fortschritt in der Cloud gesichert, und die Freunde-Funktionen (Einladungen, Werkstattbesuche, Rennen gegen Freunde) werden freigeschaltet.</p>
+        <p>Nein, du kannst als Gast spielen. Meldest du dich mit Google, Apple (auf dem iPhone), Facebook oder einem E-Mail-Code an, wird dein Fortschritt in der Cloud gesichert, und die Freunde-Funktionen (Einladungen, Werkstattbesuche, Rennen gegen Freunde) werden freigeschaltet.</p>
       </details>
       <details id="faq-freunde">
         <summary>Wie spiele ich mit meinen Freunden?</summary>
-        <p>Melde dich mit Google, Facebook oder einem E-Mail-Code an und wähle einen Nickname. Tippe auf dem Bildschirm FREUNDE auf EINLADUNG SENDEN oder gib den Code deines Freundes ein. Wer deinen Einladungslink öffnet, fügt dich sofort hinzu; der Link ist 1 Stunde gültig. Danach könnt ihr gegenseitig eure Werkstätten besuchen und gegen eure Autos fahren.</p>
+        <p>Melde dich an und wähle einen Nickname. Tippe auf dem Bildschirm FREUNDE auf EINLADUNG SENDEN oder gib den Code deines Freundes ein. Wer deinen Einladungslink öffnet, fügt dich sofort hinzu; der Link ist 1 Stunde gültig. Danach könnt ihr gegenseitig eure Werkstätten besuchen und gegen eure Autos fahren.</p>
       </details>
       <details id="faq-kisten">
         <summary>Weiß ich, was in einer Kiste steckt?</summary>
-        <p>Ja. Die Autos jeder Kiste und ihre Chancen stehen im Shop direkt neben der Kiste. Findest du ein Auto erneut, bekommt es einen Stern mehr, und jedes Auto, das du zum ersten Mal findest, bringt Juwelen.</p>
+        <p>Ja. Die Autos und Teile jeder Kiste und ihre Chancen stehen im Shop direkt neben der Kiste. Findest du ein Auto erneut, bekommt es einen Stern mehr, und jedes Auto, das du zum ersten Mal findest, bringt Juwelen.</p>
       </details>
       <details id="faq-sprachen">
         <summary>In welchen Sprachen gibt es das Spiel?</summary>
-        <p>Auf Deutsch, Englisch, Französisch, Spanisch und Türkisch. Das Spiel startet in der Sprache deines Handys, und du kannst sie jederzeit in den EINSTELLUNGEN ändern.</p>
+        <p>Auf Türkisch, Englisch, Spanisch, Deutsch, Französisch, Portugiesisch, Russisch und Indonesisch. Das Spiel startet in der Sprache deines Handys, und du kannst sie jederzeit in den EINSTELLUNGEN ändern.</p>
       </details>
       <details id="faq-loeschen">
         <summary>Wie lösche ich mein Konto und meine Daten?</summary>
         <p>Geh im Spiel auf PROFIL → KONTO → MEIN KONTO LÖSCHEN (EINSTELLUNGEN → KONTO UND DATENSCHUTZ → SPIELKONTO führt an dieselbe Stelle). Wenn du das Spiel nicht öffnen kannst, nutze das Formular auf der Seite <a href="{{link:delete}}">Konto- und Datenlöschung</a>.</p>
-      </details>
-      <details id="faq-start">
-        <summary>Wo gibt es das Spiel? Auch fürs iPhone?</summary>
-        <p>Auto Yard ist kostenlos bei Google Play: <a href="{{playUrl}}" rel="noopener">jetzt bei Google Play laden</a>. Die iPhone-Version erscheint am 12. Dezember im App Store, und du kannst sie schon jetzt <a href="{{appStoreUrl}}" rel="noopener">im App Store vorbestellen</a>. Wer vorbestellt, bekommt beim ersten Start am Erscheinungstag die Gründer-Belohnung.</p>
       </details>
     </div>
   </div>
@@ -219,7 +301,7 @@
   <div class="wrap narrow">
     <img class="hero-logo" src="{{asset:/assets/img/brand/logo-960.webp}}" width="960" height="198" loading="lazy" decoding="async" alt="" aria-hidden="true">
     <h2 id="schluss-titel">Deine Werkstatt wartet auf dich</h2>
-    <p>Die Schlüssel gehören dir: Dein erster Kunde steht schon vor der Tür.</p>
+    <p>Die Schlüssel gehören dir: Dein erster Kunde steht vor der Tür, und die Tuning-Halle ist offen.</p>
     {{> cta}}
     {{> share}}
   </div>

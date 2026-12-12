@@ -273,6 +273,37 @@
     else addEventListener("load", watch, { once: true });
   }
 
+  // ---------- iPhone / iPad: tek mağaza düğmeleri (başlıktaki İNDİR) App Store'a gitsin ----------
+  const isApple = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  if (isApple) for (const a of document.querySelectorAll("a[data-ios-href]")) a.href = a.dataset.iosHref;
+
+  // ---------- Önce / sonra kaydırıcısı: kaydırıcı görselin üstünde, değer --pos değişkenine yazılır ----------
+  for (const box of document.querySelectorAll("[data-ba]")) {
+    const range = box.querySelector("input[type=range]");
+    if (!range) continue;
+    const apply = () => box.style.setProperty("--pos", `${range.value}%`);
+    range.addEventListener("input", apply);
+    apply();
+  }
+
+  // ---------- Kaydırınca beliren bölümler (ekranda olanlar hemen görünür: yanıp sönme olmaz) ----------
+  const revealables = document.querySelectorAll("[data-reveal]");
+  if (revealables.length && "IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    const ro = new IntersectionObserver((entries) => {
+      for (const e of entries) {
+        if (e.isIntersecting) {
+          e.target.classList.add("is-in");
+          ro.unobserve(e.target);
+        }
+      }
+    }, { rootMargin: "0px 0px -8% 0px" });
+    for (const el of revealables) {
+      if (el.getBoundingClientRect().top < innerHeight) el.classList.add("is-in");
+      else ro.observe(el);
+    }
+    document.documentElement.classList.add("js-reveal");
+  }
+
   // ---------- SSS: #sss-... ile gelinirse ilgili soruyu aç ----------
   function openFromHash() {
     const id = decodeURIComponent(location.hash.slice(1));

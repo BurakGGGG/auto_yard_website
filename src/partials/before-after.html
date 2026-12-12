@@ -1,0 +1,12 @@
+<figure class="ba" data-ba data-reveal>
+        <div class="ba-img">
+          <img src="{{asset:/assets/img/mod/sahin-once-1280.webp}}" srcset="{{asset:/assets/img/mod/sahin-once-640.webp}} 640w, {{asset:/assets/img/mod/sahin-once-1280.webp}} 1280w" sizes="(min-width: 1100px) 1040px, 94vw" width="1280" height="720" loading="lazy" decoding="async" alt="{{t.ba_alt_before}}">
+          <img class="ba-after" src="{{asset:/assets/img/mod/sahin-sonra-1280.webp}}" srcset="{{asset:/assets/img/mod/sahin-sonra-640.webp}} 640w, {{asset:/assets/img/mod/sahin-sonra-1280.webp}} 1280w" sizes="(min-width: 1100px) 1040px, 94vw" width="1280" height="720" loading="lazy" decoding="async" alt="{{t.ba_alt_after}}">
+          <span class="ba-label before" aria-hidden="true">{{t.ba_before}}</span>
+          <span class="ba-label after" aria-hidden="true">{{t.ba_after}}</span>
+          <label class="visually-hidden" for="ba-range">{{t.ba_range}}</label>
+          <input type="range" id="ba-range" min="0" max="100" value="50">
+          {{> ba-knob}}
+        </div>
+        <figcaption>{{t.ba_caption}}</figcaption>
+      </figure>

@@ -4,7 +4,7 @@
   "androidPackage": "com.autoyard.app",
   "playStoreLive": true,
   "appStoreId": "6837476640",
-  "appStoreStatus": "preorder",
+  "appStoreStatus": "live",
   "appStoreCountries": {
     "tr": "tr",
     "en": "us",

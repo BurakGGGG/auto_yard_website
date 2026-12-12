@@ -1,0 +1,7 @@
+<div class="device" data-video>
+        <div class="screen">
+          <img src="{{asset:/assets/img/poster/fragman-1280.webp}}" srcset="{{asset:/assets/img/poster/fragman-640.webp}} 640w, {{asset:/assets/img/poster/fragman-960.webp}} 960w, {{asset:/assets/img/poster/fragman-1280.webp}} 1280w" sizes="(min-width: 1040px) 960px, 92vw" width="1280" height="720" loading="lazy" decoding="async" alt="{{t.poster_alt}}">
+          <video muted loop playsinline preload="none" data-src="{{asset:/assets/video/fragman-720.mp4}}" data-src-small="{{asset:/assets/video/fragman-480.mp4}}" aria-label="{{t.video_label}}" hidden></video>
+        </div>
+        {{> video-toggle}}
+      </div>

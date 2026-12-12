@@ -1,24 +1,24 @@
-<!--meta {"updated": "2026-12-02", "title": "Auto Yard", "description": "Auto Yard: şehirdeki garajında arabaları tamir et, hurdalıktan klasikleri kurtar, drag yarışlarında kazan. Android için ücretsiz garaj oyunu."} -->
-<section class="hero rays">
+<!--meta {"updated": "2026-12-12", "title": "Auto Yard", "description": "Auto Yard: garajında arabaları tamir et, modifiye dükkânında baştan yarat, drag pistinde kazan. Android ve iPhone için ücretsiz garaj oyunu."} -->
+<div class="news-bar">
+  <p><span class="tag-new">YENİ</span> Modifiye dükkânı açıldı, Auto Yard artık iPhone'da da! <a href="#modifiye">Modifiyeye göz at →</a></p>
+</div>
+
+<section class="hero-neon">
+  {{> hero-bg}}
   <div class="wrap hero-inner">
     <div class="hero-copy">
-      <img class="hero-logo" src="{{asset:/assets/img/brand/logo-960.webp}}" width="960" height="198" alt="Auto Yard logosu: mavi AUTO ve sarı YARD harfleri, yanında dumanlı bir lastik" fetchpriority="high">
-      <h1>Garajını kur, <span class="hl">arabaları tamir et</span>, pistte kazan!</h1>
-      <p class="lead">Şehrin trafiğinden kenara çeken müşterilerin arabalarını onar, hurdalıktan çıkardığın klasikleri ayağa kaldır, drag pistinde vitesi zamanında atıp rakiplerini geç. Kazandıkça garajını büyüt ve hayalindeki garajı tasarla.</p>
+      <p class="neon-kicker"><span class="tag-new">YENİ</span> Büyük güncelleme: Modifiye</p>
+      <img class="hero-logo" src="{{asset:/assets/img/brand/logo-960.webp}}" width="960" height="198" alt="Auto Yard logosu: mavi AUTO ve sarı YARD harfleri, yanında dumanlı bir lastik">
+      <h1>Garajını kur, arabaları tamir et, <span class="hl">modifiyeyle parlat!</span></h1>
+      <p class="lead">Müşterilerin arabalarını onar, hurdalıktan klasikleri kurtar, sonra modifiye dükkânında aracını baştan yarat: boya, kaplama, jant, stance, neon. Drag pistinde vitesi zamanında at, garajını şehrin en havalı garajı yap.</p>
       {{> cta}}
       <ul class="chips">
         <li>{{> chip-check}}Ücretsiz</li>
         <li>{{> chip-check}}Android 7.0+</li>
-        <li>{{> chip-check}}Türkçe · English · Español · Deutsch · Français</li>
+        <li>{{> chip-check}}iPhone · iOS 15+</li>
+        <li>{{> chip-check}}8 dilde</li>
         <li>{{> chip-check}}Misafir olarak oyna</li>
       </ul>
-    </div>
-    <div class="device" data-video>
-      <div class="screen">
-        <img src="{{asset:/assets/img/poster/poster-1280.webp}}" srcset="{{asset:/assets/img/poster/poster-640.webp}} 640w, {{asset:/assets/img/poster/poster-960.webp}} 960w, {{asset:/assets/img/poster/poster-1280.webp}} 1280w" sizes="(min-width: 960px) 560px, 92vw" width="1280" height="720" alt="Oyundan bir kare: tuğla duvarlı garajda liftlerde tamir edilen arabalar">
-        <video muted loop playsinline preload="none" data-src="{{asset:/assets/video/tanitim-720.mp4}}" data-src-small="{{asset:/assets/video/tanitim-480.mp4}}" aria-label="{{t.video_label}}" hidden></video>
-      </div>
-      {{> video-toggle}}
     </div>
   </div>
 </section>
@@ -27,37 +27,108 @@
 <section class="stats" aria-label="Sayılarla Auto Yard">
   <div class="wrap">
     <ul>
-      <li><strong>74</strong><span>sahip olabileceğin araç</span></li>
+      <li><strong>80</strong><span>sahip olabileceğin araç</span></li>
+      <li><strong>294</strong><span>modifiye parçası</span></li>
+      <li><strong>492</strong><span>dekor eşyası</span></li>
       <li><strong>28</strong><span>restore edilecek klasik</span></li>
-      <li><strong>263</strong><span>dekor eşyası</span></li>
       <li><strong>99</strong><span>seviye</span></li>
     </ul>
   </div>
 </section>
 <div class="hazard" aria-hidden="true"></div>
 
+<section class="mod-section" id="modifiye" aria-labelledby="modifiye-baslik">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker kicker-neon">Yeni · Modifiye dükkânı</p>
+      <h2 id="modifiye-baslik" class="neon-title">Aracını <span class="hl-neon">baştan yarat</span></h2>
+      <p>Atölyenin ikinci kepengi açıldı: içeride döner tablası, parça rafları ve kasalarıyla koca bir modifiye deposu var. Kaydırıcıyı çek, farkı gör.</p>
+    </div>
+
+    {{> before-after}}
+
+    <ul class="mod-grid" data-reveal>
+      <li class="mod-card"><span class="sw sw-paint" aria-hidden="true"></span><h3>Boya</h3><span class="mod-count">106 renk</span><p>Parlak, metalik, mat ve sedef bitişler.</p></li>
+      <li class="mod-card"><span class="sw sw-spray" aria-hidden="true"></span><h3>Sihirli sprey</h3><span class="mod-count">İstediğin renk</span><p>Renk çarkından kendi rengini seç, tek sıkışta boya.</p></li>
+      <li class="mod-card"><span class="sw sw-wrap" aria-hidden="true"></span><h3>Kaplama</h3><span class="mod-count">34 kaplama</span><p>GT şeridi, dama, JDM bant, kamuflaj, karbon, kaplan.</p></li>
+      <li class="mod-card"><span class="sw sw-rim" aria-hidden="true"></span><h3>Jant</h3><span class="mod-count">44 jant</span><p>Jant ebatını inç inç büyüt ya da küçült.</p></li>
+      <li class="mod-card"><span class="sw sw-rimpaint" aria-hidden="true"></span><h3>Jant boyası</h3><span class="mod-count">29 renk</span><p>Alaşım, parlak, mat, anodize ve efsane krom.</p></li>
+      <li class="mod-card"><span class="sw sw-caliper" aria-hidden="true"></span><h3>Kaliper</h3><span class="mod-count">22 renk</span><p>Jantın arkasından parlayan fren kaliperleri.</p></li>
+      <li class="mod-card"><span class="sw sw-tire" aria-hidden="true"></span><h3>Lastik</h3><span class="mod-count">Semi-slick · arazi</span><p>Pist lastiği ya da tırtıklı arazi lastiği.</p></li>
+      <li class="mod-card"><span class="sw sw-stance" aria-hidden="true"></span><h3>Stance</h3><span class="mod-count">5 coilover</span><p>Aracı yere yapıştır, tekerlere kamber ver.</p></li>
+      <li class="mod-card"><span class="sw sw-glass" aria-hidden="true"></span><h3>Cam filmi</h3><span class="mod-count">4 ton</span><p>Açık fümeden limuzin karanlığına.</p></li>
+      <li class="mod-card"><span class="sw sw-lights" aria-hidden="true"></span><h3>Far ve stop</h3><span class="mod-count">14 far · 8 stop</span><p>Xenon, buz mavisi, füme stop, yakut LED…</p></li>
+      <li class="mod-card"><span class="sw sw-neon" aria-hidden="true"></span><h3>Neon</h3><span class="mod-count">8 alt neon</span><p>Gökkuşağı ve kovalamaca neonlar efsane.</p></li>
+      <li class="mod-card"><span class="sw sw-plate" aria-hidden="true"></span><h3>Plaka</h3><span class="mod-count">18 plaka</span><p>Üstüne kendi yazını yaz.</p></li>
+    </ul>
+
+    <div class="mod-duo" data-reveal>
+      <div class="mod-panel">
+        <h3>Modifiye dükkânı</h3>
+        <p>CAR PARTS dükkânında parçaları oyun parasıyla al, depoda aracına tak.</p>
+        <ul class="ticks">
+          <li>Döner tabla: aracı parmağınla çevir, her açıdan bak</li>
+          <li>Günün fırsatı: her gün 3 parçada %30'a varan indirim</li>
+          <li>Parça kasaları: epik ve efsane parçalar, oranlar açıkça yazar</li>
+          <li>Söktüğün jant, lastik ve neon envanterine döner</li>
+        </ul>
+      </div>
+      <div class="mod-panel">
+        <h3>Performans</h3>
+        <p>Görünüş kadar güç de önemli: motor, turbo, hava akışı, şanzıman, lastik ve gövde için her araçta 30 parça.</p>
+        <ul class="ticks">
+          <li>Sokak'tan Efsane'ye 5 kademe, araç bir üst sınıfa çıkar</li>
+          <li>Canlı dinamometre: önce/sonra güç eğrisi</li>
+          <li>Klasiklere karbüratör, elektriklilere batarya parçaları</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="everywhere" data-reveal>
+      <h3>Modifiyen her yerde görünür</h3>
+      <p>Emek verdiğin araç yalnız senin garajında kalmaz.</p>
+      <ul>
+        <li>{{> icon-garage}}Garajını ziyaret eden arkadaşlarında</li>
+        <li>{{> icon-flag}}Drag pistinde rakibin olduğunda</li>
+        <li>{{> icon-eye}}Sıralamada yarışın izlenirken</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt trailer" aria-labelledby="fragman-baslik">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker">Fragman</p>
+      <h2 id="fragman-baslik">36 saniyede Auto Yard</h2>
+      <p>Garaj, tamir, hurdadan efsaneye, modifiye ve drag pisti: hepsi oyundan, olduğu gibi.</p>
+    </div>
+    {{> trailer}}
+  </div>
+</section>
+
 <section class="section" id="ozellikler" aria-labelledby="ozellikler-baslik">
   <div class="wrap">
     <div class="section-head">
       <p class="kicker">Neler yapabilirsin?</p>
       <h2 id="ozellikler-baslik">Bir garajdan çok daha fazlası</h2>
-      <p>Tamirhane, hurdalık, modifiye atölyesi, drag pisti ve arkadaşların: hepsi aynı şehirde.</p>
+      <p>Tamirhane, hurdalık, modifiye dükkânı, drag pisti ve arkadaşların: hepsi aynı şehirde.</p>
     </div>
     <ul class="feature-list">
-      <li class="feature">
+      <li class="feature" data-reveal>
         <figure class="shot"><img src="{{asset:/assets/img/shots/tamir-tr-1280.webp}}" srcset="{{asset:/assets/img/shots/tamir-tr-640.webp}} 640w, {{asset:/assets/img/shots/tamir-tr-1280.webp}} 1280w" sizes="(min-width: 900px) 600px, 92vw" width="1280" height="775" loading="lazy" decoding="async" alt="Şehir görünümü: dekorlu garajın önünde tamir edilen bir Volkan Passage B5 ve tamir paneli"></figure>
         <div>
           <p class="kicker">Tamirhane</p>
           <h3>Müşteriler trafikten gelir</h3>
-          <p>Arızalanan araç kenara çeker; sen ona dokunup lifte alırsın. Motor, fren, lastik, kaporta, döşeme… İş bitince ₺ balonuna dokun, parayı topla. Bekleyen müşteri sabırsızlanır, geç kalırsan kornaya basıp gider!</p>
+          <p>Arızalanan araç kenara çeker; sen ona dokunup lifte alırsın. Motor, fren, lastik, kaporta, döşeme… İş bitince para balonuna dokun, kazancını topla. Bekleyen müşteri sabırsızlanır, geç kalırsan kornaya basıp gider!</p>
           <ul class="ticks">
             <li>7 iş türü: hızlı lastik değişiminden fren revizyonuna</li>
-            <li>Taşınabilir 3 lift, 4 garaj boyutu, tamir hızı yükseltmeleri</li>
+            <li>Taşınabilir liftler, büyüyen garaj, tamir hızı yükseltmeleri</li>
             <li>10 garaj rütbesi ve 99 seviye</li>
           </ul>
         </div>
       </li>
-      <li class="feature">
+      <li class="feature" data-reveal>
         <figure class="shot"><img src="{{asset:/assets/img/shots/hurdalik-tr-1280.webp}}" srcset="{{asset:/assets/img/shots/hurdalik-tr-640.webp}} 640w, {{asset:/assets/img/shots/hurdalik-tr-1280.webp}} 1280w" sizes="(min-width: 900px) 600px, 92vw" width="1280" height="775" loading="lazy" decoding="async" alt="Hurdalık: hurda yığınları, vinç, su kulesi ve paslı klasik arabalar"></figure>
         <div>
           <p class="kicker">Hurdalık</p>
@@ -65,51 +136,38 @@
           <p>Haritadaki hurdalıkta paslı klasikler seni bekliyor. Yığınları karıştır, cıvatadan pistona parçaları topla, eksik parçayı arkadaşından iste. Lifte koyduğun hurda, aşama aşama pırıl pırıl bir klasiğe dönüşür.</p>
           <ul class="ticks">
             <li>28 klasik: Anadur A-67'den Lambertini Miruna'ya</li>
-            <li>Her gün yenilenen 3 araç, 8 saatte dolan yığınlar</li>
+            <li>Her gün yenilenen araçlar, zamanla dolan hurda yığınları</li>
             <li>Necati Usta, çırağı Cemo ve kendi müziğiyle ayrı bir harita</li>
           </ul>
         </div>
       </li>
-      <li class="feature">
+      <li class="feature" data-reveal>
         <figure class="shot"><img src="{{asset:/assets/img/shots/drag-tr-1280.webp}}" srcset="{{asset:/assets/img/shots/drag-tr-640.webp}} 640w, {{asset:/assets/img/shots/drag-tr-1280.webp}} 1280w" sizes="(min-width: 900px) 600px, 92vw" width="1280" height="775" loading="lazy" decoding="async" alt="Drag pisti: başlangıç ışıklarında iki spor araba, köşede devir saati"></figure>
         <div>
           <p class="kicker">Drag pisti</p>
           <h3>Çıkışı yakala, vitesi zamanında at</h3>
-          <p>300 metrelik pistte direksiyon yok, beceri var: ışıklar yanınca tam zamanında çık, ibre yeşile gelince vitesi at. Rakipler aracına göre eşleşir; kaybedersen bir rövanş hakkın var.</p>
+          <p>Pistte direksiyon yok, beceri var: ışıklar yanınca tam zamanında çık, ibre yeşile gelince vitesi at. Rakipler aracına göre eşleşir; kaybedersen bir rövanş hakkın var.</p>
           <ul class="ticks">
             <li>Gerçek vites kutusu modeli, kusursuz çıkış ve vites</li>
             <li>Her araca özel rekor ve rekor temposunu gösteren hayalet</li>
-            <li>Yarışların çoğu arkadaşlarının modifiyeli araçlarına karşı</li>
+            <li>Rakiplerin çoğu arkadaşlarının modifiyeli araçları</li>
           </ul>
         </div>
       </li>
-      <li class="feature">
-        <figure class="shot"><img src="{{asset:/assets/img/shots/modifiye-tr-1280.webp}}" srcset="{{asset:/assets/img/shots/modifiye-tr-640.webp}} 640w, {{asset:/assets/img/shots/modifiye-tr-1280.webp}} 1280w" sizes="(min-width: 900px) 600px, 92vw" width="1280" height="775" loading="lazy" decoding="async" alt="Modifiye atölyesi: motor parçaları, dinamometre grafiği ve önce/sonra performans çubukları"></figure>
-        <div>
-          <p class="kicker">Modifiye</p>
-          <h3>Aracını bir üst sınıfa taşı</h3>
-          <p>Motor, turbo, hava akışı, şanzıman, lastik ve gövde: her araç için 30 parça. Dinamometre önce/sonra farkını anında gösterir; doğru parçalarla aracın bir üst sınıfa çıkar.</p>
-          <ul class="ticks">
-            <li>6 kategori, Sokak'tan Efsane'ye 5 kademe</li>
-            <li>Klasiklere karbüratör, elektriklilere batarya parçaları</li>
-            <li>Canlı dinamometre ve güç eğrisi</li>
-          </ul>
-        </div>
-      </li>
-      <li class="feature">
+      <li class="feature" data-reveal>
         <figure class="shot"><img src="{{asset:/assets/img/shots/dekor-tr-1280.webp}}" srcset="{{asset:/assets/img/shots/dekor-tr-640.webp}} 640w, {{asset:/assets/img/shots/dekor-tr-1280.webp}} 1280w" sizes="(min-width: 900px) 600px, 92vw" width="1280" height="775" loading="lazy" decoding="async" alt="Garajı düzenle ekranı: ızgaralı zemin, eşya kategorileri ve atölye eşyaları"></figure>
         <div>
           <p class="kicker">Dekorasyon</p>
           <h3>Hayalindeki garajı tasarla</h3>
-          <p>Zemini karo karo boya, iç duvarlar ör, duvarlara tabela ve poster as. Jakuzi, dev akvaryum, hatta özel helikopter… Araçlarını garajında sergile, ziyarete gelen arkadaşların görsün.</p>
+          <p>Zemini karo karo boya, iç duvarlar ör, duvarlara tabela ve poster as. Jakuzi, dev akvaryum, kediler, hatta özel helikopter… Araçlarını garajında sergile, ziyarete gelen arkadaşların görsün.</p>
           <ul class="ticks">
-            <li>263 eşya: atölye, yaşam alanı, avlu, bitki, lüks</li>
+            <li>492 eşya: atölye, yaşam alanı, avlu, bitki, lüks</li>
             <li>Karo karo zemin boyama, iç duvarlar ve duvar kaplamaları</li>
             <li>Dekor garajının değerini de artırır</li>
           </ul>
         </div>
       </li>
-      <li class="feature">
+      <li class="feature" data-reveal>
         <figure class="shot"><img src="{{asset:/assets/img/shots/arkadaslar-tr-1280.webp}}" srcset="{{asset:/assets/img/shots/arkadaslar-tr-640.webp}} 640w, {{asset:/assets/img/shots/arkadaslar-tr-1280.webp}} 1280w" sizes="(min-width: 900px) 600px, 92vw" width="1280" height="775" loading="lazy" decoding="async" alt="Arkadaşlar ekranı: avatarlı arkadaş kartları, vitrin araçları ve istatistikler"></figure>
         <div>
           <p class="kicker">Arkadaşlar</p>
@@ -122,7 +180,7 @@
           </ul>
         </div>
       </li>
-      <li class="feature">
+      <li class="feature" data-reveal>
         <figure class="shot"><img src="{{asset:/assets/img/shots/kasa-tr-1280.webp}}" srcset="{{asset:/assets/img/shots/kasa-tr-640.webp}} 640w, {{asset:/assets/img/shots/kasa-tr-1280.webp}} 1280w" sizes="(min-width: 900px) 600px, 92vw" width="1280" height="775" loading="lazy" decoding="async" alt="Showroom mağazası: kasa listesi, tabladaki süper kasa ve araçların çıkma oranları"></figure>
         <div>
           <p class="kicker">Koleksiyon</p>
@@ -139,11 +197,27 @@
   </div>
 </section>
 
-<section class="cars-section rays" id="araclar" aria-labelledby="araclar-baslik">
+<section class="garages rays" aria-labelledby="garajlar-baslik">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker">Oyunculardan</p>
+      <h2 id="garajlar-baslik">Oyuncuların kurduğu garajlar</h2>
+      <p>Bu kareler gerçek oyuncu garajlarından: neonlu sergiler, dama zeminler, tıka basa koleksiyonlar. Seninki nasıl olacak?</p>
+    </div>
+    <figure class="pano" data-reveal><img src="{{asset:/assets/img/garages/panorama-1920.webp}}" srcset="{{asset:/assets/img/garages/panorama-960.webp}} 960w, {{asset:/assets/img/garages/panorama-1920.webp}} 1920w" sizes="(min-width: 1180px) 1124px, (min-width: 701px) 94vw, 220vw" width="1920" height="540" loading="lazy" decoding="async" alt="Panorama: ahşap zeminli dev garajda onlarca renkli araçtan oluşan koleksiyon, yanda tamir liftleri"></figure>
+    <ul class="garage-grid" data-reveal>
+      <li><figure><img src="{{asset:/assets/img/garages/garaj-neon-960.webp}}" srcset="{{asset:/assets/img/garages/garaj-neon-640.webp}} 640w, {{asset:/assets/img/garages/garaj-neon-960.webp}} 960w" sizes="(min-width: 1100px) 360px, (min-width: 700px) 46vw, 92vw" width="1280" height="720" loading="lazy" decoding="async" alt="Cam showroom'lu garaj: neon ışıklı modifiyeli araçlar, havuzlu bahçe ve köşede şehir yolu"><figcaption>Neonlu showroom</figcaption></figure></li>
+      <li><figure><img src="{{asset:/assets/img/garages/garaj-sergi-960.webp}}" srcset="{{asset:/assets/img/garages/garaj-sergi-640.webp}} 640w, {{asset:/assets/img/garages/garaj-sergi-960.webp}} 960w" sizes="(min-width: 1100px) 360px, (min-width: 700px) 46vw, 92vw" width="1280" height="720" loading="lazy" decoding="async" alt="Kırmızı ve damalı zeminde sergilenen modifiyeli araçlar, yanında koltuklu dinlenme alanı ve yılbaşı ağacı"><figcaption>Dama zeminli sergi</figcaption></figure></li>
+      <li><figure><img src="{{asset:/assets/img/garages/garaj-tugla-960.webp}}" srcset="{{asset:/assets/img/garages/garaj-tugla-640.webp}} 640w, {{asset:/assets/img/garages/garaj-tugla-960.webp}} 960w" sizes="(min-width: 1100px) 360px, (min-width: 700px) 46vw, 92vw" width="1280" height="720" loading="lazy" decoding="async" alt="Tuğla duvarlı garaj: içeride lift ve damalı zemin, avluda klasik araçlar ve çim bahçe"><figcaption>Tuğla garaj, klasik avlu</figcaption></figure></li>
+    </ul>
+  </div>
+</section>
+
+<section class="cars-section section-alt" id="araclar" aria-labelledby="araclar-baslik">
   <div class="wrap section-head">
     <p class="kicker">Araçlar</p>
-    <h2 id="araclar-baslik">36 markadan 74 araç</h2>
-    <p>Tofan Şahan'dan Togra TX-10'a, Anadur A-67'den Ferrazzi 488 Pisto'ya; hepsi gerçekçi performans değerleriyle. Kaydır, hepsine bak.</p>
+    <h2 id="araclar-baslik">37 markadan 80 araç</h2>
+    <p>Tofan Şahan'dan Togra TX-10'a, Anadur A-67'den Ferrazzi 488 Pisto'ya; hepsi gerçekçi performans değerleriyle ve hepsi modifiyeye hazır. Kaydır, hepsine bak.</p>
   </div>
   <ul class="car-strip" tabindex="0" aria-labelledby="araclar-baslik">
     {{> cars-tr}}
@@ -151,7 +225,7 @@
   <p class="wrap cars-note">Şehirde polis araçları da var: kovalamacayı izleyebilirsin ama onlara sahip olamazsın.</p>
 </section>
 
-<section class="section section-alt" aria-labelledby="dahasi-baslik">
+<section class="section" aria-labelledby="dahasi-baslik">
   <div class="wrap">
     <div class="section-head">
       <p class="kicker">Ve dahası</p>
@@ -159,57 +233,65 @@
     </div>
     <ul class="more-grid">
       <li class="more-card"><span class="more-icon" aria-hidden="true">{{> icon-city}}</span><h3>Yaşayan şehir</h3><p>Trafik ışıkları, sirenleriyle polis kovalamacaları, her gün değişen showroom afişi, kuş sesleri ve uzaktan gelen kornalar.</p></li>
-      <li class="more-card"><span class="more-icon" aria-hidden="true">{{> icon-target}}</span><h3>Görevler ve başarımlar</h3><p>Her gün 5, her hafta 5 görev; zorluk senin oyununa göre ayarlanır. 22 başarımda 85 yıldız seni bekliyor.</p></li>
+      <li class="more-card"><span class="more-icon" aria-hidden="true">{{> icon-target}}</span><h3>Görevler ve başarımlar</h3><p>Her gün ve her hafta yeni görevler; zorluk senin oyununa göre ayarlanır. Başarımlarda yıldızlar seni bekliyor.</p></li>
       <li class="more-card"><span class="more-icon" aria-hidden="true">{{> icon-camera}}</span><h3>Fotoğraf ve sinema modu</h3><p>Arayüzü gizle, kamerayı serbest bırak; garajının logolu fotoğrafını çek ya da sinema modunda şehri izle.</p></li>
-      <li class="more-card"><span class="more-icon" aria-hidden="true">{{> icon-cloud}}</span><h3>Bulut kaydı</h3><p>Google, Facebook ya da e-posta koduyla giriş yaparsan ilerlemen buluta yedeklenir; telefon değiştirsen de kaybolmaz. İstersen misafir olarak da oynarsın.</p></li>
+      <li class="more-card"><span class="more-icon" aria-hidden="true">{{> icon-cloud}}</span><h3>Bulut kaydı</h3><p>Google, Apple, Facebook ya da e-posta koduyla giriş yaparsan ilerlemen buluta yedeklenir; telefon değiştirsen de kaybolmaz. İstersen misafir olarak da oynarsın.</p></li>
       <li class="more-card"><span class="more-icon" aria-hidden="true">{{> icon-shield}}</span><h3>Adil oyun</h3><p>Reklamlar yalnızca sen REKLAM İZLE'ye dokunursan açılır ve asla gem vermez. Kasa oranları mağazada açıkça yazar.</p></li>
-      <li class="more-card"><span class="more-icon" aria-hidden="true">{{> icon-music}}</span><h3>Özgün müzik</h3><p>Garaj, drag pisti ve hurdalık için oyuna özel bestelenmiş üç müzik teması; şehrin sesleri ve polis sirenleri de oyunda üretiliyor.</p></li>
+      <li class="more-card"><span class="more-icon" aria-hidden="true">{{> icon-music}}</span><h3>Özgün müzik</h3><p>Garaj, drag pisti ve hurdalık için oyuna özel bestelenmiş müzikler; şehrin sesleri ve polis sirenleri de oyunda üretiliyor.</p></li>
     </ul>
   </div>
 </section>
 
-<section class="section" id="sss" aria-labelledby="sss-baslik">
+<section class="section section-alt" id="sss" aria-labelledby="sss-baslik">
   <div class="wrap">
     <div class="section-head">
       <p class="kicker">SSS</p>
       <h2 id="sss-baslik">Sık sorulan sorular</h2>
     </div>
     <div class="faq">
+      <details id="sss-cikis">
+        <summary>Nereden indirebilirim? iPhone'da var mı?</summary>
+        <p>Evet! Auto Yard hem Google Play'de hem App Store'da ücretsiz: <a href="{{playUrl}}" rel="noopener">Google Play'den indir</a> ya da <a href="{{appStoreUrl}}" rel="noopener">App Store'dan indir</a>. Aynı hesapla giriş yaparsan ilerlemen iki telefonda da seninle.</p>
+      </details>
       <details id="sss-ucretsiz">
         <summary>Auto Yard ücretsiz mi?</summary>
-        <p>Evet, oyunu indirmek ve oynamak ücretsiz. İstersen Google Play üzerinden isteğe bağlı gem paketleri alabilirsin; ama gemler oyunda da kazanılır (seviye atlayınca, günlük girişte, görevlerde), satın almak zorunlu değil.</p>
+        <p>Evet, oyunu indirmek ve oynamak ücretsiz. İstersen Google Play ya da App Store üzerinden isteğe bağlı gem paketleri alabilirsin; ama gemler oyunda da kazanılır (seviye atlayınca, günlük girişte, görevlerde), satın almak zorunlu değil.</p>
+      </details>
+      <details id="sss-modifiye">
+        <summary>Modifiye parçalarını nasıl alırım?</summary>
+        <p>Modifiye deposundaki CAR PARTS dükkânından oyun parasıyla alırsın; her gün 3 parça indirimdedir. Epik ve efsane parçalar ile neonlar parça kasalarından çıkar, çıkma oranları kasanın yanında yazar. SİHİRLİ SPREY ile istediğin rengi gemle seçersin. Söktüğün jant, lastik, cam filmi, far, stop, neon ve plaka envantere döner; boya, kaplama ve jant/kaliper boyası takılınca harcanır.</p>
+      </details>
+      <details id="sss-gorunur">
+        <summary>Modifiye ettiğim aracı arkadaşlarım görür mü?</summary>
+        <p>Evet. Garajını ziyaret edenler, drag pistinde seninle eşleşenler ve sıralamada yarışını izleyenler aracını boyası, jantı, neonu ve stance'iyle görür. Bunun için iki tarafın da oyunu güncel tutması yeterli.</p>
       </details>
       <details id="sss-reklam">
         <summary>Oyunda reklam var mı?</summary>
-        <p>Yalnızca isteğe bağlı ödüllü reklamlar var. Reklam sadece sen REKLAM İZLE'ye dokunursan açılır; karşılığında yarış ödülün ikiye katlanır ya da uzun bir tamirin kalan süresi yarıya iner. Araya giren ya da banner reklam yok, reklamlar asla gem vermez ve günde en fazla 12 reklam izlenebilir.</p>
+        <p>Yalnızca isteğe bağlı ödüllü reklamlar var. Reklam sadece sen REKLAM İZLE'ye dokunursan açılır; karşılığında yarış ödülün ikiye katlanır ya da uzun bir tamirin kalan süresi yarıya iner. Araya giren ya da banner reklam yok ve reklamlar asla gem vermez.</p>
       </details>
       <details id="sss-telefon">
         <summary>Hangi telefonlarda oynanır?</summary>
-        <p>Android 7.0 ve üzeri, 64 bit (arm64) telefonlarda. Oyun telefonuna göre grafik ayarını kendisi seçer; AYARLAR'dan değiştirebilir, pil tasarrufunu açabilirsin.</p>
+        <p>Android 7.0 ve üzeri, 64 bit (arm64) telefonlarda ve iOS 15 ya da üzeri iPhone'larda. Oyun telefonuna göre grafik ayarını kendisi seçer; AYARLAR'dan değiştirebilir, pil tasarrufunu açabilirsin.</p>
       </details>
       <details id="sss-hesap">
         <summary>Hesap açmam gerekiyor mu?</summary>
-        <p>Hayır, misafir olarak oynayabilirsin. Google, Facebook ya da e-posta koduyla giriş yaparsan ilerlemen buluta yedeklenir ve arkadaş özellikleri (davet, garaj ziyareti, arkadaş yarışları) açılır.</p>
+        <p>Hayır, misafir olarak oynayabilirsin. Google, Apple (iPhone'da), Facebook ya da e-posta koduyla giriş yaparsan ilerlemen buluta yedeklenir ve arkadaş özellikleri (davet, garaj ziyareti, arkadaş yarışları) açılır.</p>
       </details>
       <details id="sss-arkadas">
         <summary>Arkadaşlarımla nasıl oynarım?</summary>
-        <p>Google, Facebook ya da e-posta koduyla giriş yapıp takma adını seç. ARKADAŞLAR ekranında DAVET LİNKİ GÖNDER'e dokun ya da arkadaşının kodunu gir. Davet linkini açan arkadaşın seni hemen ekler; link 1 saat geçerlidir. Sonra garajlarını gezebilir, araçlarına karşı yarışabilirsin.</p>
+        <p>Giriş yapıp takma adını seç. ARKADAŞLAR ekranında DAVET LİNKİ GÖNDER'e dokun ya da arkadaşının kodunu gir. Davet linkini açan arkadaşın seni hemen ekler; link 1 saat geçerlidir. Sonra garajlarını gezebilir, araçlarına karşı yarışabilirsin.</p>
       </details>
       <details id="sss-kasa">
         <summary>Kasalardan ne çıkacağı belli mi?</summary>
-        <p>Evet. Her kasadaki araçlar ve çıkma oranları mağazada, kasanın yanında yazar. Aynı aracı yeniden bulursan yıldızı artar; ilk kez bulduğun araç gem kazandırır.</p>
+        <p>Evet. Her kasadaki araçlar ve parçalar ile çıkma oranları mağazada, kasanın yanında yazar. Aynı aracı yeniden bulursan yıldızı artar; ilk kez bulduğun araç gem kazandırır.</p>
       </details>
       <details id="sss-dil">
         <summary>Oyun hangi dillerde?</summary>
-        <p>Türkçe, İngilizce, İspanyolca, Almanca ve Fransızca. Oyun telefonunun dilinde açılır; dilediğin zaman AYARLAR'dan değiştirebilirsin.</p>
+        <p>Türkçe, İngilizce, İspanyolca, Almanca, Fransızca, Portekizce, Rusça ve Endonezce. Oyun telefonunun dilinde açılır; dilediğin zaman AYARLAR'dan değiştirebilirsin.</p>
       </details>
       <details id="sss-silme">
         <summary>Hesabımı ve verilerimi nasıl silerim?</summary>
         <p>Oyunda PROFİL → HESAP → HESABIMI SİL yolunu izle (AYARLAR → HESAP VE GİZLİLİK → OYUN HESABI da aynı yere çıkar). Oyuna erişemiyorsan <a href="{{link:delete}}">Hesap ve Veri Silme</a> sayfasındaki formu kullan.</p>
-      </details>
-      <details id="sss-cikis">
-        <summary>Nereden indirebilirim? iPhone'da var mı?</summary>
-        <p>Auto Yard Google Play'de ücretsiz: <a href="{{playUrl}}" rel="noopener">Google Play'den indir</a>. iPhone sürümü 12 Aralık'ta App Store'da çıkıyor, şimdiden <a href="{{appStoreUrl}}" rel="noopener">App Store'da ön kayıt olabilirsin</a>. Ön kayıt olanlar çıkış günü oyunu açınca Kurucu Ödülü'nü alır.</p>
       </details>
     </div>
   </div>
@@ -219,7 +301,7 @@
   <div class="wrap narrow">
     <img class="hero-logo" src="{{asset:/assets/img/brand/logo-960.webp}}" width="960" height="198" loading="lazy" decoding="async" alt="" aria-hidden="true">
     <h2 id="son-baslik">Garajın seni bekliyor</h2>
-    <p>Anahtarlar sende: ilk müşterin şimdiden kapıda.</p>
+    <p>Anahtarlar sende: ilk müşterin kapıda, modifiye deposu açık.</p>
     {{> cta}}
     {{> share}}
   </div>
